@@ -71,7 +71,7 @@ export const article: Article = {
   <a href="https://s.shopee.com.br/3g5C1miV3G" rel="sponsored noopener noreferrer" target="_blank">Comprar Adubo NPK 10-10-10 na Shopee agora ↗</a>
 </div>
 
-<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Fertilizante é produto químico: leia o rótulo da embalagem que chegar, use luvas e calçado fechado e lave as mãos depois. Mantenha crianças e animais longe durante a aplicação e até a grama ser regada, guarde o saco fechado e fora do alcance deles. Este texto não indica quantidade: a medida certa vem do rótulo e de um agrônomo ou de uma loja agropecuária.</p></div>
+<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Fertilizante é produto químico: leia o rótulo da embalagem que chegar, use luvas e calçado fechado e lave as mãos depois. Mantenha crianças e animais longe durante a aplicação e até a grama ser regada e secar, guarde o saco fechado e fora do alcance deles. Este texto não indica quantidade: a medida certa vem do rótulo e de um agrônomo ou de uma loja agropecuária.</p></div>
 
 <div class="buy-btn">
   <a href="https://s.shopee.com.br/3g5C1miV3G" rel="sponsored noopener noreferrer" target="_blank">Comprar Adubo NPK 10-10-10 na Shopee agora ↗</a>

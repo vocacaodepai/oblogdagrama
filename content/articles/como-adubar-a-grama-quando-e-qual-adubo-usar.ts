@@ -32,6 +32,7 @@ export const article: Article = {
     { label: "Embrapa: Empresa Brasileira de Pesquisa Agropecuária", url: "https://www.embrapa.br/" },
     { label: "IAC: Instituto Agronômico de Campinas", url: "https://www.iac.sp.gov.br/" },
     { label: "ESALQ/USP: Escola Superior de Agricultura Luiz de Queiroz", url: "https://www.esalq.usp.br/" },
+    { label: "Pennington (fabricante, EUA): segurança com fertilizantes para crianças e animais (esperar regar e secar, e seguir o rótulo)", url: "https://www.pennington.com/all-products/fertilizer/resources/10-fertilizer-safety-tips-for-pets-kids-and-adults" },
   ],
   content: `
 <p><strong>Adubar a grama</strong> é repor os nutrientes que o gramado gasta ao crescer e que saem junto com cada corte. Para a maior parte dos jardins, isso significa usar um adubo rico em nitrogênio, na fase de crescimento, espalhado de forma uniforme, na dose da embalagem e seguido de rega. Fora isso, a melhor decisão vem de uma análise de solo.</p>

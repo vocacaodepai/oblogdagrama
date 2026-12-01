@@ -13,6 +13,7 @@ export const article: Article = {
   productSubcategory: "aparador-rocadeira",
   productScore: 7.9,
   date: "2026-11-27",
+  updated: "2026-12-01",
   readTime: 8,
   imageQuery: "brush cutter trimmer head",
   seed: 4220,
@@ -123,7 +124,7 @@ export const article: Article = {
 <li>Protetor montado e sem trincas.</li>
 <li>Pedras, arames e brinquedos retirados da área antes de ligar.</li>
 </ul>
-<p>A <a href="https://www.husqvarna.com/pt/aprender-e-descobrir/como-tirar-o-maximo-partido-da-sua-rocadora/" rel="noopener noreferrer" target="_blank">Husqvarna Portugal</a> orienta pelo menos 10 metros de distância e nenhuma pessoa perto de quem roça. Se o manual da sua máquina pedir mais, siga o manual. Para o resto do equipamento, veja as opções de <a href="/artigos/perneira-de-rocadeira-shopee-marseg-ou-impar">perneira para roçadeira</a>, de <a href="/artigos/cinto-duplo-alca-motor-on-shopee-rocadeira">cinto duplo</a> e o guia sobre <a href="/artigos/ruido-de-rocadeira-e-cortador-como-proteger-a-audicao">ruído e proteção da audição</a>. Em terreno inclinado, leia antes <a href="/artigos/como-cortar-grama-em-declive-com-seguranca">como cortar grama em declive com segurança</a>.</p>
+<p>A <a href="https://www.husqvarna.com/pt/aprender-e-descobrir/como-tirar-o-maximo-partido-da-sua-rocadora/" rel="noopener noreferrer" target="_blank">Husqvarna Portugal</a> orienta pelo menos 10 metros de distância e nenhuma pessoa perto de quem roça. Manuais de roçadeira, como o da STIHL FS 55, pedem 15 metros: na dúvida, fique com 15 metros ou com o que o manual da sua máquina pedir, o que for maior. Para o resto do equipamento, veja as opções de <a href="/artigos/perneira-de-rocadeira-shopee-marseg-ou-impar">perneira para roçadeira</a>, de <a href="/artigos/cinto-duplo-alca-motor-on-shopee-rocadeira">cinto duplo</a> e o guia sobre <a href="/artigos/ruido-de-rocadeira-e-cortador-como-proteger-a-audicao">ruído e proteção da audição</a>. Em terreno inclinado, leia antes <a href="/artigos/como-cortar-grama-em-declive-com-seguranca">como cortar grama em declive com segurança</a>.</p>
 <p>Procure uma assistência técnica se a rosca do eixo estiver gasta, se a máquina vibrar com a peça nova, se o carretel soltar durante o uso ou se a caixa de engrenagem fizer barulho. Nesses casos, trocar só o cabeçote não resolve e insistir aumenta o risco.</p>
 <div class="buy-btn">
   <a href="https://s.shopee.com.br/9V3MtlPLes" rel="sponsored noopener noreferrer" target="_blank">Comprar Carretel Laranja 115 x 75 na Shopee agora ↗</a>

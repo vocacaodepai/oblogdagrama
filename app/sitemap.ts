@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { INSTITUTIONAL_PATHS, INSTITUTIONAL_UPDATED } from "@/components/InstitutionalPage";
+import { categoriaTotalPages } from "@/components/listing/CategoriaPage";
 import { ARTICLES_PER_PAGE, NEWS_PER_PAGE, countPages, slicePage } from "@/components/listing/paginate";
 import { categories, getArticlesByCategory, getComparativos, site, sortedArticles } from "@/lib/articles";
 import { author } from "@/lib/author";
@@ -83,6 +84,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  // Só entram as páginas que a rota de categoria gera de fato: "produtos" e "guias-e-dicas"
+  // são de página única (categoriaTotalPages), então /pagina/2 em diante não existe (404).
   const categorias = categories.flatMap((c) =>
     paginated(
       `/categoria/${c.slug}`,
@@ -90,7 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       ARTICLES_PER_PAGE,
       { changeFrequency: "daily", priority: 0.7 },
       { changeFrequency: "weekly", priority: 0.4 }
-    )
+    ).slice(0, categoriaTotalPages(c.slug))
   );
 
   const autor: Entry[] = [

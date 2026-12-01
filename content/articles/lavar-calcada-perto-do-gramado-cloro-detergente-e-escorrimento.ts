@@ -10,6 +10,7 @@ export const article: Article = {
     "Lavar calçada perto do gramado leva cloro, detergente e sal para a borda da grama: veja os sinais de dano, como proteger a borda e como recuperar o estrago.",
   category: "cuidados",
   date: "2026-11-11",
+  updated: "2026-12-01",
   readTime: 8,
   imageQuery: "garden hose washing patio",
   seed: 3904,
@@ -72,7 +73,7 @@ export const article: Article = {
 <li>Usar sabão neutro em pouca quantidade e só no piso, nunca despejado na borda.</li>
 <li>Deixar ácido, desengordurante e água sanitária para a mancha que realmente precisa, longe do gramado e sempre conforme o rótulo.</li>
 </ul>
-<p>Sobre o carro, a EPA diz que, em casa, o melhor é lavar numa superfície permeável, como grama ou cascalho, com sabão sem fosfato e usado com moderação. Troque o ponto a cada lavagem e enxágue a grama depois. Em área com gordura, como a da churrasqueira, o guia de <a href="/artigos/gasolina-ou-oleo-derramado-no-gramado-o-que-fazer">gasolina ou óleo derramado</a> também ajuda.</p>
+<p>Sobre o carro, a primeira opção da EPA é o lava-rápido, que nos Estados Unidos é obrigado a dar destino correto à água. Para quem lava em casa, a agência indica uma superfície permeável, como grama ou cascalho, com sabão sem fosfato e usado com moderação. O motivo é proteger rios e lagos, porque o solo filtra a água antes que ela chegue a eles, e não fazer bem à grama. Para o gramado, sabão, graxa e poeira de freio continuam sendo risco: se lavar sobre a grama, use pouco sabão, troque o ponto a cada lavagem e enxágue a grama depois. Em área com gordura, como a da churrasqueira, o guia de <a href="/artigos/gasolina-ou-oleo-derramado-no-gramado-o-que-fazer">gasolina ou óleo derramado</a> também ajuda.</p>
 
 <h2>Depois de lavar: enxágue a grama com água limpa</h2>
 <p>O enxágue é a etapa que mais salva a borda. Terminada a lavagem, passe a mangueira em jato suave sobre a faixa de grama que recebeu respingo, por alguns minutos, até a água escorrer limpa e sem espuma. O objetivo é diluir e empurrar o resíduo para baixo, em vez de deixá-lo secar sobre as folhas.</p>
@@ -126,7 +127,7 @@ export const article: Article = {
     {
       question: "Posso lavar o carro em cima do gramado?",
       answer:
-        "A EPA diz que, em casa, o melhor é lavar em superfície permeável, como grama ou cascalho, com sabão sem fosfato e pouco produto. Mude de ponto a cada lavagem, não deixe sabão acumular e enxágue a grama no fim. Na dúvida, use um lava-rápido ou piso com ralo.",
+        "Para a grama, o mais seguro é não lavar em cima dela: a água do carro leva sabão, graxa e poeira de freio. A EPA indica primeiro o lava-rápido e, para quem lava em casa, uma superfície permeável, como grama ou cascalho, mas o objetivo ali é proteger rios e lagos, não o gramado. Se lavar sobre a grama, use sabão sem fosfato e pouco produto, mude de ponto a cada lavagem, não deixe sabão acumular e enxágue a grama no fim.",
     },
     {
       question: "Quanto tempo leva para a borda amarelada se recuperar?",

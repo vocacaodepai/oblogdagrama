@@ -10,6 +10,7 @@ export const article: Article = {
     "Mofo, limo e algas na grama sintética pedem limpeza com água, escova e sabão neutro. Veja as causas, o que não usar e quando refazer a base ou chamar o instalador.",
   category: "sintetica",
   date: "2026-11-08",
+  updated: "2026-12-01",
   readTime: 9,
   imageQuery: "artificial turf wet shade",
   seed: 1162,
@@ -75,7 +76,7 @@ export const article: Article = {
 
 <h2>O que não usar para tirar mofo, limo e algas</h2>
 <p>Aqui as fontes concordam em parte e divergem em parte. A TS Quadras proíbe alvejantes, inclusive os à base de cloro, e demais produtos químicos abrasivos, e recomenda apenas água e sabão neutro. A Belgotex pede para evitar produtos químicos agressivos e solventes, que podem danificar a grama, e proíbe máquinas de alta pressão de água.</p>
-<p>A Exelgreen, empresa francesa, também diz para nunca usar líquidos à base de ácido, como água sanitária ou hipoclorito de sódio, porque danificam as fibras. Ao mesmo tempo, essa ficha indica biocida para fungos, manchas ou musgo e cita produtos comerciais europeus. Trata-se de uma fonte comercial estrangeira, com produtos que podem nem ser vendidos no Brasil, e os fabricantes brasileiros citados mandam ficar na água com sabão neutro.</p>
+<p>A Exelgreen, empresa francesa, também diz para nunca usar o que chama de líquidos à base de ácido, e cita água sanitária e hipoclorito de sódio, porque danificam as fibras quando usados em concentração alta demais. A ficha erra na química (água sanitária e hipoclorito são alcalinos, não ácidos), mas o recado prático vale para os dois lados: produto forte, ácido ou alcalino, fica de fora. O vinagre diluído que o mesmo guia sugere para xixi de animal é um ácido fraco e entra só diluído em água, com enxágue. Ao mesmo tempo, essa ficha indica biocida para fungos, manchas ou musgo e cita produtos comerciais europeus. Trata-se de uma fonte comercial estrangeira, com produtos que podem nem ser vendidos no Brasil, e os fabricantes brasileiros citados mandam ficar na água com sabão neutro.</p>
 <p>Por isso este guia não indica produto nem dose. Se o piso não responde à limpeza com água e sabão neutro, o caminho é perguntar ao fabricante ou ao instalador se existe produto aprovado para aquele modelo. Qualquer produto aplicado por conta própria pode causar manchas, danificar o fio e, em muitos casos, a garantia.</p>
 <p>Quanto à garantia, o manual da TS Quadras traz o uso de água e sabão neutro, sem cloro nem abrasivos, entre os cuidados especiais do piso. Confira o texto do seu termo antes de tentar qualquer coisa. Detalhes de cobertura e do que se pergunta na compra estão em <a href="/artigos/grama-sintetica-durabilidade-uv-e-garantia-o-que-perguntar">durabilidade, raios UV e garantia</a>.</p>
 

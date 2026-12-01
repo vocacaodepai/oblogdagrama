@@ -81,7 +81,7 @@ export const article: Article = {
 <p>A bermuda ganha quando o uso é pesado, o sol é o dia inteiro e você aceita cortar toda semana no calor. Ela perde quando o canto é sombreado ou quando a ideia é um gramado de pouca manutenção. Essas indicações são orientações gerais, e a cultivar, o solo e o manejo mudam o resultado, por isso converse com o produtor da sua região antes de fechar a compra.</p>
 
 <h2>Como plantar e cuidar da grama bermuda</h2>
-<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Cortador e aparador machucam: use calçado fechado, óculos e protetor auricular, afaste crianças e animais e desligue o equipamento (e retire da tomada ou a vela) antes de limpar ou regular a lâmina. Se for usar adubo, leia o rótulo, use luvas e mantenha pets fora da área até a rega.</p></div>
+<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Cortador e aparador machucam: use calçado fechado, óculos e protetor auricular, afaste crianças e animais e desligue o equipamento (e retire da tomada ou a vela) antes de limpar ou regular a lâmina. Se for usar adubo, leia o rótulo, use luvas e mantenha pets fora da área até o adubo ser regado e a grama secar.</p></div>
 <p>Para o gramado novo, o UF/IFAS indica placas, mudas picadas (sprigs) ou plugs, e lembra que só a bermuda comum cresce de semente. Em placas, regue duas ou mais vezes ao dia por 2 a 3 semanas, até as raízes firmarem. Não corte antes de 14 a 21 dias e não adube nos primeiros 30 a 60 dias. O passo a passo está em <a href="/artigos/como-plantar-grama-em-placas-passo-a-passo">como plantar grama em placas</a>.</p>
 <ol>
 <li>Escolha um local com sol pleno e solo nivelado.</li>

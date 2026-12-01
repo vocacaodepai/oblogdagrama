@@ -72,7 +72,7 @@ export const article: Article = {
 <p>Resumindo a regra segura: não regue gramado com água do mar e, se a água do poço for salobra, converse com um agrônomo antes de escolher a grama.</p>
 
 <h2>Exemplo: casa de praia de 80 m² e passo a passo</h2>
-<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Adubo é produto químico: leia o rótulo, use luvas, calçado fechado e óculos, e mantenha crianças e animais fora da área até a rega. Cortador e aparador machucam: desligue e desconecte antes de limpar ou regular, e afaste crianças e animais. Nunca troque a quantidade indicada na embalagem por palpite.</p></div>
+<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Adubo é produto químico: leia o rótulo, use luvas, calçado fechado e óculos, e mantenha crianças e animais fora da área até o adubo ser regado e a grama secar. Cortador e aparador machucam: desligue e desconecte antes de limpar ou regular, e afaste crianças e animais. Nunca troque a quantidade indicada na embalagem por palpite.</p></div>
 <p>Imagine um jardim de 80 m² numa casa de praia no litoral norte de São Paulo, usada nos fins de semana, com sol o dia todo e vento do mar à tarde. Em placas de 0,25 m² (0,40 m por 0,625 m), são 320 placas. Com 5% de sobra para recortes, peça 84 m². Peça orçamento a pelo menos três fornecedores, porque preço e frete variam por região.</p>
 <p>Para a rega, a referência do UF/IFAS para Santo Agostinho é de meia a três quartos de polegada por aplicação, ou cerca de 13 a 19 litros por m². Em 80 m², isso dá de 1.040 a 1.520 litros por rodada. Casa de fim de semana costuma pedir rega automática.</p>
 <ol>
