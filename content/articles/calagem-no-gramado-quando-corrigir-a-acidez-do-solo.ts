@@ -49,7 +49,7 @@ export const article: Article = {
   content: `
 <p>A <strong>calagem no gramado</strong> é a aplicação de calcário para reduzir a acidez do solo, e só vale a pena quando a análise de solo mostra que existe um problema a corrigir. Sem laudo, o calcário vira palpite: pode ser dinheiro jogado fora ou, pior, deixar o solo desequilibrado.</p>
 <p>Neste guia você entende por que o solo brasileiro costuma ser ácido, quando a correção faz sentido, como coletar a amostra e em que época aplicar. Não há dose nem quantidade por m² aqui: essa conta sai do laboratório e do técnico, e o texto explica por quê.</p>
-<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Calcário é um produto químico em pó. Leia o rótulo, use luvas, óculos e máscara, e mantenha crianças e animais afastados da área até o produto ser regado e assentar. A quantidade e o tipo de calcário vêm do laudo e do técnico, nunca de palpite.</p></div>
+<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Calcário é um produto químico em pó. Leia o rótulo, use luvas, óculos e máscara, e mantenha crianças e animais afastados da área até o produto ser regado e a grama secar. A quantidade e o tipo de calcário vêm do laudo e do técnico, nunca de palpite.</p></div>
 
 <h2>O que é calagem e por que o solo do gramado costuma ser ácido?</h2>
 <p>Calagem é a prática de incorporar cálcio e magnésio, por meio do calcário, para neutralizar a acidez do solo. A Embrapa explica que os solos tropicais costumam ser ácidos porque a chuva forte arrasta bases como cálcio e magnésio para baixo, e os minerais do solo quase não repõem essas perdas. O próprio cultivo acentua o problema, e fertilizantes amoniacais e ureia também contribuem para acidificar.</p>

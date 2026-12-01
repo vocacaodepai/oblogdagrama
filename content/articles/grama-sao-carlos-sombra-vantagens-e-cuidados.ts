@@ -83,7 +83,7 @@ export const article: Article = {
 <p>Na prática: São Carlos para quintal com meia-sombra e solo úmido, esmeralda para sol pleno e visual de tapete, batatais para área grande e orçamento curto, aceitando um visual mais rústico. Para organizar a rotina de qualquer uma delas, veja o guia de <a href="/artigos/como-cuidar-da-grama-guia-completo-para-o-ano-todo">como cuidar da grama o ano todo</a>.</p>
 
 <h2>Como cortar e adubar a grama São Carlos</h2>
-<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Cortador e aparador machucam: use calçado fechado, óculos e protetor auricular, afaste crianças e animais e desligue (e desconecte da tomada ou retire a vela) antes de limpar ou regular a lâmina. Adubo é produto químico: leia o rótulo, use luvas e mantenha pets fora da área até a rega. Nunca troque a quantidade da embalagem por palpite.</p></div>
+<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Cortador e aparador machucam: use calçado fechado, óculos e protetor auricular, afaste crianças e animais e desligue (e desconecte da tomada ou retire a vela) antes de limpar ou regular a lâmina. Adubo é produto químico: leia o rótulo, use luvas e mantenha pets fora da área até o adubo ser regado e a grama secar. Nunca troque a quantidade da embalagem por palpite.</p></div>
 <p>Para o corte, siga uma regra simples: não retire mais de um terço da altura da folha por vez. Para a espécie, o UF/IFAS indica altura de corte entre 1,5 e 2,5 polegadas, ou seja, cerca de 4 a 6 cm. Cortes rentes raspam os estolões e abrem espaço para ervas daninhas.</p>
 <ol>
 <li>Corte com o gramado seco e a lâmina afiada, para não rasgar a folha larga.</li>

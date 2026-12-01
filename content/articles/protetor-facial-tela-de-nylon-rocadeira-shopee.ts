@@ -12,6 +12,7 @@ export const article: Article = {
   productCategory: "protecao",
   productSubcategory: "oculos",
   date: "2026-11-29",
+  updated: "2026-12-01",
   readTime: 7,
   imageQuery: "brush cutter mesh visor",
   seed: 4224,
@@ -116,7 +117,7 @@ export const article: Article = {
 </tbody>
 </table>
 <p>Nenhum deles dispensa a leitura do manual da máquina. Roçadeira com lâmina metálica tende a exigir mais do que o fio de nylon, e o fabricante define o conjunto obrigatório. Em trabalho com galhos acima da cabeça, a viseira presa a uma tira simples não faz o papel de capacete.</p>
-<p>O <a href="https://www.husqvarna.com/pt/aprender-e-descobrir/como-tirar-o-maximo-partido-da-sua-rocadora/" rel="noopener noreferrer" target="_blank">guia da Husqvarna sobre roçadeira</a>, por exemplo, lista capacete com viseira e protetores acústicos no vestuário de proteção. Ele também pede pelo menos 10 metros de distância de outras pessoas, e o seu manual pode exigir mais.</p>
+<p>O <a href="https://www.husqvarna.com/pt/aprender-e-descobrir/como-tirar-o-maximo-partido-da-sua-rocadora/" rel="noopener noreferrer" target="_blank">guia da Husqvarna sobre roçadeira</a>, por exemplo, lista capacete com viseira e protetores acústicos no vestuário de proteção. Ele também pede pelo menos 10 metros de distância de outras pessoas. Manuais de roçadeira, como o da STIHL FS 55, pedem 15 metros: na dúvida, fique com 15 metros ou com o que o manual da sua máquina pedir, o que for maior.</p>
 
 <div class="buy-btn">
   <a href="https://s.shopee.com.br/8AY2GaGQ2R" rel="sponsored noopener noreferrer" target="_blank">Comprar protetor facial de tela na Shopee agora ↗</a>

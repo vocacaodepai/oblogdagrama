@@ -46,7 +46,7 @@ export const article: Article = {
   content: `
 <p>A <strong>grama para Centro-Oeste e Cerrado</strong> precisa aguentar cinco meses de seca, semanas sem chuva no meio do verão e solo ácido e pobre. Esmeralda, batatais, bermuda e santo-agostinho toleram a falta de água entrando em dormência, mas nenhuma fica verde sem rega. A escolha depende do uso do quintal e da água que você pode dar.</p>
 <p>Neste guia você vê como é o clima da região segundo a Embrapa Cerrados, o que o solo pede antes de adubar, como as espécies mais vendidas se comportam na seca, como regar de maio a setembro e quando plantar nas águas. Há também um exemplo de quintal de 120 m² e a lista dos erros que mais custam gramado por aqui.</p>
-<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Cortador e aparador machucam: use calçado fechado e óculos, afaste crianças e animais e desligue a máquina antes de regular a lâmina. Adubo e calcário são produtos químicos: leia o rótulo, use luvas e mantenha pets fora da área até a rega. Nenhuma quantidade neste guia substitui a análise de solo e a orientação de um técnico.</p></div>
+<div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Cortador e aparador machucam: use calçado fechado e óculos, afaste crianças e animais e desligue a máquina antes de regular a lâmina. Adubo e calcário são produtos químicos: leia o rótulo, use luvas e mantenha pets fora da área até o adubo ser regado e a grama secar. Nenhuma quantidade neste guia substitui a análise de solo e a orientação de um técnico.</p></div>
 
 <h2>Como é o clima do Cerrado para quem tem gramado?</h2>
 <p>A Embrapa Cerrados descreve duas estações bem separadas: a chuvosa, de outubro a abril, quando cai mais de 90% da chuva do ano, e a seca, de maio a setembro, com ausência quase total de chuva. Está tudo na <a href="https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/548605/1/cirtec09.pdf" rel="noopener noreferrer" target="_blank">circular da Embrapa Cerrados sobre o clima da região</a>. O texto é de 1982, então use os números como ordem de grandeza, e não como previsão para o seu bairro.</p>
@@ -139,7 +139,7 @@ export const article: Article = {
     {
       question: "Posso jogar calcário no gramado sem análise de solo?",
       answer:
-        "Não. Os solos do Cerrado costumam ser ácidos, mas só a análise química mostra se há acidez a corrigir e qual corretivo usar. A quantidade vem do laudo e de um técnico, nunca de palpite, e o produto exige luvas, óculos e cuidado com crianças e animais até a rega.",
+        "Não. Os solos do Cerrado costumam ser ácidos, mas só a análise química mostra se há acidez a corrigir e qual corretivo usar. A quantidade vem do laudo e de um técnico, nunca de palpite, e o produto exige luvas, óculos e cuidado com crianças e animais até o produto ser regado e a grama secar.",
     },
   ],
 };

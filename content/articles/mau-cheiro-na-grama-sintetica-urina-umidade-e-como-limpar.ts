@@ -10,6 +10,7 @@ export const article: Article = {
     "Mau cheiro na grama sintética costuma vir de urina, umidade e base sem drenagem. Veja como investigar a causa, limpar com segurança e quando chamar o instalador.",
   category: "sintetica",
   date: "2026-11-24",
+  updated: "2026-12-01",
   readTime: 7,
   imageQuery: "artificial grass front yard",
   seed: 4201,
@@ -71,7 +72,7 @@ export const article: Article = {
 <li>Enxágue com bastante água, até a espuma sumir por completo.</li>
 <li>Deixe secar ao ar livre e escove contra o sentido dos fios para levantar a fibra.</li>
 </ol>
-<p>Para neutralizar o odor, o guia da Exelgreen sugere vinagre branco e água em partes iguais, enxaguando bem depois. Teste num canto escondido antes e confira se o manual do seu piso diz outra coisa. Vale lembrar que o guia é de uma empresa da França, onde o uso com pets e o clima são outros.</p>
+<p>Para neutralizar o odor, o guia da Exelgreen sugere vinagre branco e água em partes iguais, enxaguando bem depois. Vinagre é ácido, e o mesmo guia manda nunca usar líquidos à base de ácido em concentração alta demais, porque danificam as fibras: use sempre diluído, nunca puro, e só depois de tentar água e sabão neutro. Teste num canto escondido antes e confira se o manual do seu piso diz outra coisa. Vale lembrar que o guia é de uma empresa da França, onde o uso com pets e o clima são outros.</p>
 
 <h2>Tabela: sintoma, causa provável e o que fazer</h2>
 <table>
@@ -128,7 +129,7 @@ export const article: Article = {
     {
       question: "Posso usar vinagre para tirar o cheiro da grama sintética?",
       answer:
-        "O guia da Exelgreen, empresa francesa, sugere vinagre branco e água em partes iguais para neutralizar odor de urina, com bom enxágue depois. Teste primeiro num canto escondido e confirme no manual do seu piso se há alguma restrição. Não misture o vinagre com outros produtos de limpeza.",
+        "O guia da Exelgreen, empresa francesa, sugere vinagre branco e água em partes iguais para neutralizar odor de urina, com bom enxágue depois. Como vinagre é ácido e o mesmo guia alerta que líquidos à base de ácido em concentração alta danificam as fibras, use sempre diluído, nunca puro, e só depois de tentar água e sabão neutro. Teste primeiro num canto escondido e confirme no manual do seu piso se há alguma restrição. Não misture o vinagre com outros produtos de limpeza.",
     },
     {
       question: "Água sanitária ou cloro podem ser usados na grama sintética?",

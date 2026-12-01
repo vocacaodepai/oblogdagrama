@@ -10,6 +10,7 @@ export const article: Article = {
     "Grama sintética: limpeza e manutenção sem mistério. Veja como escovar, lavar, tirar folhas e manchas, cuidar da drenagem e o que evitar, segundo fabricantes.",
   category: "sintetica",
   date: "2026-10-15",
+  updated: "2026-12-01",
   readTime: 8,
   imageQuery: "artificial lawn front yard cleaning",
   seed: 1705,
@@ -91,7 +92,7 @@ export const article: Article = {
 <p>A grama sintética não absorve água: ela passa pelo piso e vai para a base de brita. Se a água demora a sumir, a causa quase nunca é só o fio. O manual da TS Quadras manda limpar o piso logo que ele mostre acúmulo de detritos ou problemas de permeabilidade, o que indica que a sujeira pode atrapalhar a passagem da água.</p>
 <p>Um teste simples, sugestão nossa: depois de uma chuva forte, observe se há poça. Se houver, varra e escove primeiro, porque a sujeira entre as fibras pode atrapalhar a passagem da água. Se a poça continuar, o problema provavelmente está na base, e aí a solução é com o instalador.</p>
 <p>Cheiro persistente também aponta para a base, principalmente em quintal com pet. A <a href="/artigos/como-instalar-grama-sintetica-passo-a-passo">instalação da grama sintética passo a passo</a> descreve as camadas de brita, e o guia de <a href="/artigos/grama-sintetica-para-pets-cuidados-e-escolha">grama sintética para pets</a> explica por que a manta geotêxtil pode reter odor em quintal com animais.</p>
-<p>Para fezes e xixi, o guia da Exelgreen sugere neutralizar com vinagre branco e água em partes iguais e enxaguar bem com água. Teste num canto antes e siga o manual do seu piso, que pode ter outra orientação.</p>
+<p>Para fezes e xixi, comece por água e sabão neutro. Se o cheiro continuar, o guia da Exelgreen sugere neutralizar com vinagre branco e água em partes iguais e enxaguar bem com água. Vinagre é ácido, e o mesmo guia manda nunca usar líquidos à base de ácido em concentração alta demais, porque danificam as fibras: use sempre diluído, nunca puro. Teste num canto antes e siga o manual do seu piso, que pode proibir.</p>
 
 <h2>Calor, sol e o que não fazer com o piso</h2>
 <p>O sol é o maior desgaste do dia a dia. O manual da Belgotex explica que o produto recebe aditivos UV contra o desgaste, mas sugere considerar cobertura ou sombreamento, e diz que o efeito do tempo varia por região. A Exelgreen afirma que, em período de seca, a grama sintética esquenta, e que molhar de leve ajuda a ganhar alguns graus.</p>

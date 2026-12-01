@@ -12,6 +12,7 @@ export const article: Article = {
   productCategory: "corte-poda",
   productSubcategory: "aparador-rocadeira",
   date: "2026-11-26",
+  updated: "2026-12-01",
   readTime: 8,
   imageQuery: "brush cutter shoulder harness",
   seed: 4215,
@@ -151,7 +152,7 @@ export const article: Article = {
   <li>Prender o mosquetão na fita ou no cabo em vez da argola correta.</li>
   <li>Ajustar o cinto com o motor ligado.</li>
   <li>Esquecer a viseira e o protetor auricular porque o serviço é rápido.</li>
-  <li>Trabalhar com gente por perto: o guia da Husqvarna fala em pelo menos 10 metros de distância, e o seu manual pode pedir mais.</li>
+  <li>Trabalhar com gente por perto: o guia da Husqvarna fala em pelo menos 10 metros de distância, e manuais de roçadeira, como o da STIHL FS 55, pedem 15 metros. Na dúvida, fique com 15 metros ou com o que o manual da sua máquina pedir, o que for maior.</li>
 </ul>
 <p>Procure uma assistência técnica quando a argola do tubo estiver solta, torta ou ausente, e não improvise furo nem arame. Dor nas costas, no ombro ou formigamento que não passa pedem avaliação de um profissional de saúde. Em mato alto, barranco ou área extensa, um jardineiro ou operador experiente pode ser a escolha mais segura.</p>
 <p>Para o restante da proteção, compare a <a href="/artigos/perneira-de-rocadeira-shopee-marseg-ou-impar">perneira de roçadeira</a>, os <a href="/artigos/comparativo-abafadores-de-ruido-shopee-concha-ou-plug-para-rocar">abafadores de ruído para roçar</a> e o guia de <a href="/artigos/oculos-de-protecao-para-rocar-e-cortar-grama-qual-escolher">óculos de proteção para roçar</a>. O artigo sobre <a href="/artigos/ruido-de-rocadeira-e-cortador-como-proteger-a-audicao">ruído de roçadeira e cortador</a> explica o cuidado com a audição.</p>
