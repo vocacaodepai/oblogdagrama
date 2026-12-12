@@ -1,5 +1,8 @@
+import type React from "react";
 import { getPexelsImage } from "@/lib/pexels";
 import { getPixabayImage } from "@/lib/pixabay";
+import { type CoverTheme, themeFor } from "@/lib/coverTheme";
+import { CoverIcon } from "./CoverIcon";
 
 export type CoverOverride = {
   url: string;
@@ -11,51 +14,54 @@ export type CoverOverride = {
   fit?: "cover" | "contain";
 };
 
-// Fallback quando não há foto: gradiente escuro com um brilho da marca,
-// coerente com o tema (funciona no claro e no escuro).
-const GLOWS = ["#22C55E", "#84CC16", "#16A34A", "#A3E635", "#10B981", "#FACC15"];
-
+/**
+ * Capa ilustrada (molde "ilustrada"): sem foto adequada, a capa leva a cor e o ícone da seção,
+ * com a linha de grama da marca no rodapé. Antes era um gradiente escuro vazio.
+ */
 function FallbackCover({
   seed,
   className,
   label,
+  theme,
 }: {
   seed: number;
   className?: string;
   label?: string;
+  theme?: CoverTheme;
 }) {
-  const glow = GLOWS[seed % GLOWS.length];
-  const id = `cover-${seed}`;
+  const t = theme ?? themeFor("tipos", label);
+  const id = `cover-${t.key}-${seed}`;
+  // Linha de grama: lâminas de alturas variadas, sempre iguais para o mesmo artigo.
+  const blades = Array.from({ length: 34 }, (_, i) => {
+    const h = 18 + ((seed * 7 + i * 13) % 23);
+    const x = i * 12 - 4;
+    return `M${x} 240 Q${x + 3} ${240 - h * 0.6} ${x + 6 + ((i + seed) % 3)} ${240 - h} Q${x + 7} ${240 - h * 0.5} ${x + 10} 240Z`;
+  }).join(" ");
   return (
-    <div className={`relative overflow-hidden bg-ink ${className ?? ""}`} aria-hidden="true">
-      <svg viewBox="0 0 400 240" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
+    <div
+      className={`relative overflow-hidden ${className ?? ""}`}
+      style={{ backgroundColor: t.color }}
+      aria-hidden="true"
+    >
+      <svg viewBox="0 0 400 225" className="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice">
         <defs>
-          <radialGradient id={id} cx="75%" cy="20%" r="80%">
-            <stop offset="0%" stopColor={glow} stopOpacity="0.55" />
-            <stop offset="60%" stopColor={glow} stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#0C1A11" stopOpacity="0" />
+          <radialGradient id={id} cx="78%" cy="18%" r="85%">
+            <stop offset="0%" stopColor="#ffffff" stopOpacity="0.32" />
+            <stop offset="55%" stopColor="#ffffff" stopOpacity="0.04" />
+            <stop offset="100%" stopColor="#000000" stopOpacity="0.18" />
           </radialGradient>
-          <pattern id={`${id}-grid`} width="24" height="24" patternUnits="userSpaceOnUse">
-            <path d="M24 0H0V24" fill="none" stroke="#ffffff" strokeOpacity="0.06" strokeWidth="1" />
-          </pattern>
         </defs>
-        <rect width="400" height="240" fill="#0C1A11" />
-        <rect width="400" height="240" fill={`url(#${id}-grid)`} />
         <rect width="400" height="240" fill={`url(#${id})`} />
-        {label && (
-          <text
-            x="20"
-            y="212"
-            fill="#ffffff"
-            fillOpacity="0.55"
-            fontFamily="ui-sans-serif, system-ui, sans-serif"
-            fontSize="11"
-            letterSpacing="1.5"
-          >
-            {label.toUpperCase()}
-          </text>
-        )}
+        <path d={blades} transform="translate(0 -15)" fill="#000000" fillOpacity="0.14" />
       </svg>
+      <div className="absolute inset-0 flex items-center justify-center">
+        <CoverIcon name={t.icon} className="h-[42%] w-auto text-white/90 drop-shadow-sm" strokeWidth={1.3} />
+      </div>
+      {label && (
+        <span className="absolute bottom-[7%] left-[5%] font-display text-[11px] font-semibold sm:text-xs uppercase tracking-[0.14em] text-white/80">
+          {label}
+        </span>
+      )}
     </div>
   );
 }
@@ -76,6 +82,7 @@ export async function CoverImage({
   creditPlacement = "overlay",
   label,
   override,
+  theme,
 }: {
   query: string;
   seed: number;
@@ -90,16 +97,21 @@ export async function CoverImage({
   label?: string;
   /** Foto real do produto (self-hosted), usada no lugar do banco de imagens quando presente. */
   override?: CoverOverride;
+  /** Cor e ícone da seção (capa ilustrada e vitrine de produto). */
+  theme?: CoverTheme;
 }) {
   const photo = override ?? (await getPexelsImage(query, seed)) ?? (await getPixabayImage(query, seed));
 
   if (!photo) {
-    return <FallbackCover seed={seed} className={className} label={label} />;
+    const fb = <FallbackCover seed={seed} className={creditPlacement === "below" ? "aspect-[16/9] w-full rounded-xl" : className} label={label} theme={theme} />;
+    return creditPlacement === "below" ? <div className={className ?? ""}>{fb}</div> : fb;
   }
 
-  // Arte de produto (capa de comparativo, foto do fabricante ou do anúncio): aparece inteira, sem corte nem
-  // zoom, sobre uma cópia borrada dela mesma que preenche as sobras com a cor do próprio fundo da arte.
+  // Molde "vitrine": arte de produto (capa de comparativo, foto do fabricante ou do anúncio) aparece inteira,
+  // sem corte nem zoom, como um quadro sobre um fundo claro na cor da seção. Assim toda capa de produto
+  // tem o mesmo enquadramento, qualquer que seja a cor de fundo da arte.
   const productArt = !!override && override.url.startsWith("/images/products/");
+  const vt = theme ?? themeFor("produtos");
   const imgProps = {
     src: photo.url,
     width: photo.width,
@@ -110,11 +122,16 @@ export async function CoverImage({
     decoding: priority ? ("sync" as const) : ("async" as const),
   };
   const img = productArt ? (
-    <div className="relative h-full w-full overflow-hidden">
+    <div
+      className="vitrine relative flex h-full w-full items-center justify-center p-[4%]"
+      style={{ "--tint": vt.tint, "--t": vt.color } as React.CSSProperties}
+    >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img {...imgProps} alt="" aria-hidden="true" loading="lazy" fetchPriority="low" className="absolute inset-0 h-full w-full scale-125 object-cover blur-2xl" />
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img {...imgProps} alt={alt} className="relative h-full w-full object-contain" />
+      <img
+        {...imgProps}
+        alt={alt}
+        className="relative max-h-full w-auto max-w-full rounded-[6px] object-contain shadow-[0_10px_24px_-12px_rgb(15_42_26/0.45)]"
+      />
     </div>
   ) : (
     // eslint-disable-next-line @next/next/no-img-element

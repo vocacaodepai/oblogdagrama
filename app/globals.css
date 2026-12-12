@@ -84,7 +84,7 @@
   --color-ink-foreground: var(--ink-foreground);
   --color-ring: var(--ring);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-display: var(--font-nunito), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -186,6 +186,32 @@ body {
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+/* Texto na cor da seção (padrão de capas): escurece no claro, clareia no escuro para manter contraste. */
+.theme-ink {
+  color: var(--t, var(--accent));
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-ink {
+    color: color-mix(in srgb, var(--t, var(--accent)) 45%, #ffffff);
+  }
+}
+:root[data-theme="dark"] .theme-ink {
+  color: color-mix(in srgb, var(--t, var(--accent)) 45%, #ffffff);
+}
+
+/* Molde "vitrine" das capas de produto: fundo claro na cor da seção; no escuro, um tom fechado dela. */
+.vitrine {
+  background: radial-gradient(120% 90% at 50% 0%, #ffffff 0%, var(--tint) 100%);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .vitrine {
+    background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--t) 38%, #12261a) 0%, #0f2016 100%);
+  }
+}
+:root[data-theme="dark"] .vitrine {
+  background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--t) 38%, #12261a) 0%, #0f2016 100%);
 }
 
 /* Ticker de notícias */

@@ -1,6 +1,6 @@
 import Script from 'next/script';
 import type { Metadata, Viewport } from "next";
-import { Inter, Nunito } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -12,17 +12,22 @@ import { author } from "@/lib/author";
 import { safeJsonLd } from "@/lib/seo";
 import { Analytics } from "@vercel/analytics/next";
 
-const inter = Inter({
-  subsets: ["latin"],
+// Fontes self-hosted (OFL), recortadas para o alfabeto latino em woff2: o build não depende da
+// rede do Google Fonts e a página baixa ~180 KB de fonte em vez de ~1,1 MB.
+// Títulos: Bricolage Grotesque (editorial, com eixo óptico). Texto: Inter (leitura em tela).
+const inter = localFont({
+  src: "./fonts/Inter.woff2",
+  weight: "100 900",
   variable: "--font-inter",
   display: "swap",
 });
 
-const nunito = Nunito({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
-  variable: "--font-nunito",
+const bricolage = localFont({
+  src: "./fonts/BricolageGrotesque.woff2",
+  weight: "200 800",
+  variable: "--font-bricolage",
   display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
@@ -144,7 +149,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${inter.variable} ${nunito.variable} h-full antialiased`}
+      className={`${inter.variable} ${bricolage.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>
