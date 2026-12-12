@@ -1,6 +1,6 @@
 import Script from 'next/script';
 import type { Metadata, Viewport } from "next";
-import { Inter, Nunito } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -12,15 +12,17 @@ import { author } from "@/lib/author";
 import { safeJsonLd } from "@/lib/seo";
 import { Analytics } from "@vercel/analytics/next";
 
-const inter = Inter({
-  subsets: ["latin"],
+// Fontes self-hosted (OFL): o build não depende da rede do Google Fonts.
+const inter = localFont({
+  src: "./fonts/Inter.ttf",
+  weight: "100 900",
   variable: "--font-inter",
   display: "swap",
 });
 
-const nunito = Nunito({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+const nunito = localFont({
+  src: "./fonts/Nunito.ttf",
+  weight: "200 1000",
   variable: "--font-nunito",
   display: "swap",
 });
