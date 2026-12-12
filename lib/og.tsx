@@ -7,8 +7,7 @@ export const OG_SIZE = { width: 1200, height: 630 };
 
 // Fontes lidas uma vez por processo de build (assets/fonts, licença OFL).
 const fontsPromise = Promise.all([
-  readFile(join(process.cwd(), "assets/fonts/SpaceGrotesk-700.ttf")),
-  readFile(join(process.cwd(), "assets/fonts/SpaceGrotesk-500.ttf")),
+  readFile(join(process.cwd(), "assets/fonts/BricolageGrotesque-700.ttf")),
   readFile(join(process.cwd(), "assets/fonts/JetBrainsMono-500.ttf")),
 ]);
 
@@ -31,22 +30,25 @@ function LogoMark({ size = 56 }: { size?: number }) {
 
 /**
  * Imagem Open Graph padrão do site (1200x630): fundo escuro, brilho da marca,
- * rótulo em mono, título grande em Space Grotesk e rodapé com domínio/autor.
+ * selo da seção na cor dela (padrão de capas), título em Bricolage Grotesque e rodapé com domínio/autor.
  */
 export async function renderOgImage({
   title,
   eyebrow,
   footer = "blogdagrama.com.br",
   byline,
+  color,
 }: {
   title: string;
+  /** Cor da seção (lib/coverTheme): fundo do selo e faixa lateral. */
+  color?: string;
   /** Rótulo pequeno acima do título (categoria, "Notícia", "Review"). */
   eyebrow?: string;
   footer?: string;
   /** Texto à direita no rodapé (ex.: "Por Equipe do Blog da Grama · 27 set 2026"). */
   byline?: string;
 }) {
-  const [bold, medium, mono] = await fontsPromise;
+  const [bold, mono] = await fontsPromise;
   const size = title.length > 90 ? 48 : title.length > 60 ? 56 : 64;
 
   return new ImageResponse(
@@ -63,7 +65,8 @@ export async function renderOgImage({
           backgroundImage:
             "radial-gradient(circle at 85% 15%, rgba(34,197,94,0.45) 0%, rgba(34,197,94,0) 45%), radial-gradient(circle at 15% 95%, rgba(190,242,100,0.28) 0%, rgba(190,242,100,0) 40%)",
           color: "#ECF5EA",
-          fontFamily: "Space Grotesk",
+          fontFamily: "Bricolage Grotesque",
+          ...(color ? { borderLeft: `16px solid ${color}` } : {}),
         }}
       >
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
@@ -80,8 +83,8 @@ export async function renderOgImage({
                 fontSize: 20,
                 letterSpacing: 3,
                 textTransform: "uppercase",
-                color: "#86EFAC",
-                border: "1px solid rgba(141,184,245,0.5)",
+                color: color ? "#FFFFFF" : "#86EFAC",
+                ...(color ? { backgroundColor: color } : { border: "1px solid rgba(134,239,172,0.5)" }),
                 borderRadius: 8,
                 padding: "8px 14px",
               }}
@@ -123,8 +126,7 @@ export async function renderOgImage({
     {
       ...OG_SIZE,
       fonts: [
-        { name: "Space Grotesk", data: bold, weight: 700, style: "normal" },
-        { name: "Space Grotesk", data: medium, weight: 500, style: "normal" },
+        { name: "Bricolage Grotesque", data: bold, weight: 700, style: "normal" },
         { name: "JetBrains Mono", data: mono, weight: 500, style: "normal" },
       ],
     }

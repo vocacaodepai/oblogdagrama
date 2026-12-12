@@ -19,6 +19,9 @@ import { KeyTakeaways } from "@/components/article/KeyTakeaways";
 import { NextArticle } from "@/components/article/NextArticle";
 import { ReviewDisclosure, ReviewVerdict } from "@/components/article/ReviewVerdict";
 import { ShareBar } from "@/components/article/ShareBar";
+import { StickyBuyBar } from "@/components/article/StickyBuyBar";
+import { SectionChip, StoreBadge } from "@/components/ArticleCover";
+import { articleStore, articleTheme } from "@/lib/coverTheme";
 import { TableOfContents } from "@/components/article/TableOfContents";
 import { TocDetails } from "@/components/article/TocDetails";
 import { faqJsonLd, parseOffer } from "@/components/article/schema";
@@ -83,6 +86,8 @@ export default async function ArticlePage({ params }: { params: Params }) {
   const isHouseAuthor = authorName === author.name;
   const updated = article.updated && article.updated !== article.date ? article.updated : undefined;
   const minutes = readingTime(article.content);
+  const theme = articleTheme(article);
+  const store = articleStore(article);
 
   // Uma passada só: `words` não depende dos cortes. Abaixo de 900 palavras,
   // o corpo fica inteiro (nenhum anúncio in-article).
@@ -194,17 +199,15 @@ export default async function ArticlePage({ params }: { params: Params }) {
               ]}
             />
             <div className="mt-6 flex flex-wrap items-center gap-2">
-              <Link
-                href={badgeHref}
-                className="label-mono rounded-lg border border-border bg-surface px-2.5 py-1 text-accent transition hover:border-accent"
-              >
-                {label}
+              <Link href={badgeHref} className="transition hover:opacity-85">
+                <SectionChip theme={theme} />
               </Link>
               {isReview && (
-                <span className="label-mono rounded-lg bg-ink px-2.5 py-1 text-ink-foreground">
+                <span className="label-mono rounded-md bg-ink px-2 py-1 text-ink-foreground">
                   <span className="text-accent-2">★</span> Review
                 </span>
               )}
+              {store && <StoreBadge store={store} />}
             </div>
             <h1 className="mt-4 font-display text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-5xl">
               {article.title}
@@ -277,13 +280,14 @@ export default async function ArticlePage({ params }: { params: Params }) {
             creditPlacement="below"
             label={label}
             override={article.coverImage}
+            theme={theme}
           />
         </Container>
 
         <Container className="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
           <div className="min-w-0">
             {isReview && review && (
-              <div className="mb-8">
+              <div className="mb-8" id="veredito-bloco">
                 <ReviewVerdict review={review} />
                 <ReviewDisclosure affiliate={review.affiliate} />
               </div>
@@ -345,6 +349,17 @@ export default async function ArticlePage({ params }: { params: Params }) {
           </aside>
         </Container>
       </article>
+
+      {isReview && review?.url && (
+        <StickyBuyBar
+          url={review.url}
+          product={review.tool}
+          store={store}
+          score={review.score}
+          affiliate={review.affiliate}
+          watchId="veredito-bloco"
+        />
+      )}
 
       <Container className="mt-14 pb-20">
         <AdSlot format="leaderboard" className="mb-12" />

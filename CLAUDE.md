@@ -39,7 +39,26 @@ O padrão editorial completo está em `docs/padrao-editorial.md`. Leia antes de 
   `node scripts/build-brand-assets.mjs` para regenerar `app/icon.svg` e `public/logo*.svg`.
 - Paleta (tokens em `app/globals.css`): fundo `#F6F9F1`, texto `#12301E`, destaque `#15803D`,
   secundária `#4D7C0F`, CTA âmbar `#B45309`. Tema escuro: fundo `#0C1A11`, destaque `#4ADE80`.
-- Tipografia: Nunito (títulos) e Inter (texto).
+- Tipografia (desde 12/12/2026): Bricolage Grotesque (títulos, `--font-display`) e Inter (texto), self-hosted em
+  `app/fonts/*.woff2` (recorte latino, licença OFL ao lado). OG images usam `assets/fonts/BricolageGrotesque-700.ttf`.
+- Cor por seção (`lib/coverTheme.ts`): Produtos âmbar, Comparativos ferrugem, Tipos verde, Plantio terra, Cuidados
+  azul-água, Pragas vermelho, Sintética lima, Paisagismo verde-mar, Guias e Dicas violeta. Usada nos selos, nos
+  títulos de seção da home, nos chips de categoria e na OG image.
+
+## Padrão de capa (12/12/2026, pedido do dono)
+
+Toda capa é desenhada pelo componente `components/ArticleCover.tsx`, numa caixa 16:9, em um de três moldes que o
+site escolhe sozinho:
+- **Foto**: `coverImage` em `/images/covers/` (ou Pexels/Pixabay): a foto preenche a caixa.
+- **Vitrine**: `coverImage` em `/images/products/` (capa de review e de comparativo): a arte aparece inteira, como
+  um quadro sobre fundo claro na cor da seção. Qualquer cor de fundo da arte fica com o mesmo enquadramento.
+- **Ilustrada**: sem foto, a capa leva a cor e o ícone da seção (nada de gradiente escuro vazio).
+Sobre todas vão os mesmos selos, sempre nos mesmos cantos: seção (cor dela) em cima à esquerda, nota em cima à
+direita, "Novo" (até 2 dias) e loja (Amazon/Shopee) embaixo à esquerda. **As rotinas não mudam nada**: continuam
+preenchendo `coverImage` como descrito abaixo; o selo, a cor e o molde saem do próprio artigo. Não escreva título,
+selo ou nota dentro da imagem da capa: o site já desenha esses elementos.
+No destaque da home, capa de produto ou ilustrada leva o título num painel abaixo da imagem (nunca sobre o
+produto). Review de produto único tem barra de compra fixa no celular depois do veredito (`StickyBuyBar`).
 
 ## Imagens de capa (ordem de busca)
 

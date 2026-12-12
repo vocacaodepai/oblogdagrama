@@ -12,19 +12,22 @@ import { author } from "@/lib/author";
 import { safeJsonLd } from "@/lib/seo";
 import { Analytics } from "@vercel/analytics/next";
 
-// Fontes self-hosted (OFL): o build não depende da rede do Google Fonts.
+// Fontes self-hosted (OFL), recortadas para o alfabeto latino em woff2: o build não depende da
+// rede do Google Fonts e a página baixa ~180 KB de fonte em vez de ~1,1 MB.
+// Títulos: Bricolage Grotesque (editorial, com eixo óptico). Texto: Inter (leitura em tela).
 const inter = localFont({
-  src: "./fonts/Inter.ttf",
+  src: "./fonts/Inter.woff2",
   weight: "100 900",
   variable: "--font-inter",
   display: "swap",
 });
 
-const nunito = localFont({
-  src: "./fonts/Nunito.ttf",
-  weight: "200 1000",
-  variable: "--font-nunito",
+const bricolage = localFont({
+  src: "./fonts/BricolageGrotesque.woff2",
+  weight: "200 800",
+  variable: "--font-bricolage",
   display: "swap",
+  adjustFontFallback: "Arial",
 });
 
 const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
@@ -146,7 +149,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${inter.variable} ${nunito.variable} h-full antialiased`}
+      className={`${inter.variable} ${bricolage.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>

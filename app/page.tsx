@@ -22,6 +22,7 @@ import {
   sortedArticles,
 } from "@/lib/articles";
 import { news, sortedNews } from "@/lib/news";
+import { themeFor } from "@/lib/coverTheme";
 import { absoluteUrl, metaDescription, safeJsonLd, alternatesFor } from "@/lib/seo";
 
 const HOME_TITLE = "O Blog da Grama: tudo sobre grama, plantio e cuidados com o gramado";
@@ -78,6 +79,7 @@ function CategoryBlock({ category, items }: { category: (typeof categories)[numb
         title={CATEGORY_TITLES[category.slug] ?? category.label}
         href={`/categoria/${category.slug}`}
         linkText="Ver categoria"
+        color={themeFor(category.slug).color}
       />
       <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {items.map((a) => (
@@ -193,6 +195,7 @@ export default function Home() {
             <section aria-label="Melhores produtos">
               <SectionHeading
                 label="Melhores produtos"
+                color={themeFor("produtos").color}
                 title="O que vale comprar para o gramado"
                 href="/categoria/produtos"
                 linkText="Ver todas as indicações"
@@ -210,6 +213,7 @@ export default function Home() {
             <section aria-label="Comparativos">
               <SectionHeading
                 label="Analisamos"
+                color={themeFor("comparativos").color}
                 title="Comparativos de produtos"
                 href="/reviews"
                 linkText="Todos os comparativos"
