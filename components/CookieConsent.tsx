@@ -7,7 +7,7 @@ import { CONSENT_OPEN_EVENT, useConsent, writeConsent } from "@/lib/consent";
 /**
  * Aviso de cookies (LGPD). Só é montado quando há scripts de terceiros no site
  * (Google AdSense configurado). A escolha fica no localStorage do visitante e
- * o script de anúncios só carrega depois dela (ver AdSenseLoader).
+ * define se os anúncios podem ser personalizados (ver AdSenseLoader).
  */
 export function CookieConsent({ enabled }: { enabled: boolean }) {
   const consent = useConsent();

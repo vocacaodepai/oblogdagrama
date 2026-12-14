@@ -10,6 +10,8 @@ import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { site } from "@/lib/articles";
 import { author } from "@/lib/author";
 import { safeJsonLd } from "@/lib/seo";
+// lib/consent é módulo de cliente: as constantes usadas no servidor vêm de lib/consentKey.
+import { CONSENT_KEY, CONSENT_VERSION } from "@/lib/consentKey";
 import { Analytics } from "@vercel/analytics/next";
 
 // Fontes self-hosted (OFL), recortadas para o alfabeto latino em woff2: o build não depende da
@@ -41,6 +43,9 @@ const SEARCH_CONSOLE_TOKEN = process.env.NEXT_PUBLIC_GSC_VERIFICATION ?? "";
 
 // Aplica o tema salvo antes da primeira pintura (evita "flash" ao trocar de tema).
 const THEME_INIT = `(function(){try{var t=localStorage.getItem("obdg-theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t)}}catch(e){}})();`;
+
+// Roda antes do adsbygoogle.js: sem aceite no aviso de cookies, os anúncios são não personalizados.
+const ADS_INIT = `(function(){var q=window.adsbygoogle=window.adsbygoogle||[];var ok=false;try{var c=JSON.parse(localStorage.getItem("${CONSENT_KEY}"));ok=!!c&&c.version===${CONSENT_VERSION}&&c.ads===true}catch(e){}q.requestNonPersonalizedAds=ok?0:1})();`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -154,7 +159,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
-        {ADSENSE_CLIENT && <meta name="google-adsense-account" content={ADSENSE_CLIENT} />}
+        {ADSENSE_CLIENT && (
+          <>
+            <meta name="google-adsense-account" content={ADSENSE_CLIENT} />
+            <script dangerouslySetInnerHTML={{ __html: ADS_INIT }} />
+            <script
+              async
+              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+              crossOrigin="anonymous"
+            />
+          </>
+        )}
       </head>
       <body className="flex min-h-full flex-col bg-background text-foreground">
         <a href="#conteudo" className="skip-link">

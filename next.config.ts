@@ -66,7 +66,11 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  env: { NEXT_PUBLIC_BASE_PATH: isStaticExport ? `/${repoName}` : "" },
+  env: {
+    NEXT_PUBLIC_BASE_PATH: isStaticExport ? `/${repoName}` : "",
+    // ID do publisher no AdSense (público, vai no HTML). Variável definida e vazia desliga os anúncios.
+    NEXT_PUBLIC_ADSENSE_CLIENT: process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "ca-pub-5212610948635761",
+  },
   poweredByHeader: false,
   images: { unoptimized: true },
   ...(isStaticExport
