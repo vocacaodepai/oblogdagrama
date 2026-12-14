@@ -122,22 +122,11 @@ consentimento, robots, sitemap, canonical por página); o que falta é o ID.
    URLs está indexada. Confirme que `contato@blogdagrama.com.br` recebe e-mail.
 2. **Crie a conta** no AdSense com o domínio `blogdagrama.com.br` (o AdSense
    normaliza o `www`). Anote o ID do publisher, formato `ca-pub-XXXXXXXXXXXXXXXX`.
-3. **Cadastre `NEXT_PUBLIC_ADSENSE_CLIENT`** na Vercel (Production) com esse ID
-   e faça um redeploy. Com isso o site passa a: emitir a meta
-   `google-adsense-account` em todas as páginas, mostrar o aviso de cookies
-   (LGPD) e carregar o script `adsbygoogle.js` só depois da escolha do
-   visitante (quem recusa recebe anúncios não personalizados).
-4. **Crie `public/ads.txt`** com exatamente uma linha e quebra de linha final,
-   trocando os X pelo seu ID sem o prefixo `ca-`:
-
-   ```
-   google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
-   ```
-
-   Faça o deploy e abra `https://www.blogdagrama.com.br/ads.txt` no navegador:
-   tem que responder como texto puro (o `next.config.ts` já força o
-   Content-Type). O arquivo não existe no repositório de propósito: ele é
-   criado quando o ID existir.
+3. **ID do publisher**: já está no código (`next.config.ts`, desde 14/12/2026).
+   O `adsbygoogle.js` fica no `<head>` de todas as páginas; sem aceite no aviso
+   de cookies, os anúncios são pedidos como não personalizados.
+   `NEXT_PUBLIC_ADSENSE_CLIENT` vazia desliga tudo.
+4. **`ads.txt`**: já publicado pela rota `app/ads.txt`.
 5. **Peça a verificação** no painel do AdSense. Ele reconhece a meta tag ou o
    `ads.txt`. Aguarde a revisão (dias a semanas).
 6. **Depois da aprovação**, no painel: em "Privacidade e mensagens", ative a

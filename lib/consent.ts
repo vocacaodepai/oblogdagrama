@@ -1,12 +1,12 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { CONSENT_KEY, CONSENT_VERSION } from "./consentKey";
 
 /** Consentimento de cookies (LGPD). Guardado no localStorage do visitante. */
-export const CONSENT_KEY = "obdg-consent";
 export const CONSENT_EVENT = "obdg:consent";
 export const CONSENT_OPEN_EVENT = "obdg:consent-open";
-export const CONSENT_VERSION = 1;
+export { CONSENT_KEY, CONSENT_VERSION };
 
 export type Consent = {
   version: number;

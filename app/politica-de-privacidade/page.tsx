@@ -7,7 +7,7 @@ import { author } from "@/lib/author";
 const PATH = "/politica-de-privacidade";
 const TITLE = "Política de Privacidade";
 const DESCRIPTION =
-  "Como o Blog da Grama trata dados pessoais conforme a LGPD: logs de hospedagem, cookies de publicidade do Google AdSense só com consentimento, seus direitos e como exercê-los.";
+  "Como o Blog da Grama trata dados pessoais conforme a LGPD: logs de hospedagem, anúncios do Google AdSense personalizados só com consentimento, seus direitos e como exercê-los.";
 
 function ExternalLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
