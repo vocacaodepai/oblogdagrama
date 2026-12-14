@@ -25,7 +25,7 @@ export default function PoliticaEditorialPage() {
     >
       <h2 id="quem-responde">1. Quem responde pelo conteúdo</h2>
       <p>
-        Todo o conteúdo do {site.name} é produzido e assinado pela{" "}
+        Todo o conteúdo do Blog da Grama é produzido e assinado pela{" "}
         <Link href={author.url}>{author.name}</Link>. Não inventamos nomes nem credenciais: se um
         texto tiver autor, revisor ou colaborador identificado, o nome aparece na página. A redação
         responde por cada erro e por cada correção.
@@ -83,13 +83,17 @@ export default function PoliticaEditorialPage() {
         letras a sugerir uma revisão que não existiu.
       </p>
 
-      <h2 id="ferramentas-de-escrita">6. Ferramentas de apoio à escrita</h2>
+      <h2 id="ferramentas-de-escrita">6. Automação e inteligência artificial</h2>
       <p>
-        A redação pode usar ferramentas automatizadas de apoio à escrita para organizar ideias,
-        montar o primeiro rascunho ou apontar erros de gramática. Nada sai assim para o leitor: todo
-        texto é lido, checado contra as fontes, corrigido e aprovado por uma pessoa da redação, que
-        assume a responsabilidade editorial pelo que foi publicado. Se um texto sair errado, a culpa
-        não é da ferramenta.
+        Os artigos, as notícias e as análises deste site são escritos com inteligência artificial e
+        publicados de forma automatizada, a partir das fontes e dos dados descritos nesta página.
+        Antes de ir ao ar, cada texto passa por verificações automáticas de formato e de campos
+        obrigatórios. Nem todo texto é lido por uma pessoa antes da publicação.
+      </p>
+      <p>
+        A responsabilidade pelo que está publicado é do site. Se você encontrar um erro, avise: ele
+        é conferido e corrigido como descrito na seção 10. Por isso também, confira no rótulo, no
+        manual ou com um profissional antes de aplicar um produto ou usar uma máquina.
       </p>
 
       <h2 id="padrao-minimo">7. Padrão mínimo de cada artigo</h2>
@@ -162,15 +166,13 @@ export default function PoliticaEditorialPage() {
       <p>
         O site se sustenta com anúncios do Google AdSense e com links de afiliado da Amazon e da Shopee, só na
         categoria Melhores Produtos. Anunciante não escolhe pauta, não lê texto antes da publicação e não recebe
-        nota ou menção em troca de investimento. Como compromisso editorial, não colocamos anúncio
-        acima do título nem no meio de instruções de segurança. As regras completas estão em{" "}
+        nota ou menção em troca de investimento. Nos blocos de anúncio que o próprio site posiciona, não há anúncio acima do título nem no meio de instruções de segurança. As regras completas estão em{" "}
         <Link href="/publicidade-e-afiliados">publicidade e afiliados</Link>.
       </p>
 
       <h2 id="imagens">12. Uso de imagens</h2>
       <p>
-        As fotos de capa vêm dos bancos Pexels e Pixabay, dentro das licenças deles, e cada uma traz
-        o crédito do fotógrafo com link. O site não usa imagens artificiais como se fossem fotos
+        As fotos de capa dos guias e das notícias vêm de acervos como Wikimedia Commons, Unsplash, Pexels e Pixabay, dentro das licenças de cada um, com o crédito do autor. Nas análises de produto, a foto é a divulgada pelo fabricante ou, nos produtos da Shopee, a do anúncio. O site não usa imagens artificiais como se fossem fotos
         reais e não usa capturas de tela de terceiros sem indicar a origem. A imagem de
         compartilhamento (a que aparece em redes sociais e mensageiros) é gerada pelo próprio site,
         com o título do texto e a marca.
@@ -192,7 +194,7 @@ export default function PoliticaEditorialPage() {
       </p>
 
       <p>
-        Versão desta política: 1 de outubro de 2026. Veja também{" "}
+        Versão desta política: 14 de dezembro de 2026. Veja também{" "}
         <Link href="/sobre">sobre o site</Link> e a{" "}
         <Link href="/politica-de-privacidade">política de privacidade</Link>.
       </p>

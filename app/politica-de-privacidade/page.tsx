@@ -33,43 +33,38 @@ export default function PoliticaPrivacidadePage() {
     >
       <p>
         Resumo para quem tem pressa: o site não pede cadastro, não tem login e não vende dados. O que
-        existe são os registros técnicos de acesso da hospedagem, uma medição de audiência sem
-        cookies e, quando os anúncios estiverem ativos, os cookies de publicidade do Google, que só
-        são usados para personalização se você aceitar no aviso de cookies.
+        existe são os registros técnicos de acesso do servidor, a medição de audiência do Google Analytics e os anúncios do Google AdSense. Cookies de medição e de personalização de anúncios dependem do que você escolher no aviso de cookies.
       </p>
 
       <h2 id="controlador">1. Quem é o responsável pelos seus dados</h2>
       <p>
-        O controlador dos dados tratados neste site é o {site.name} ({site.url}), site editado pela{" "}
+        O controlador dos dados tratados neste site é o Blog da Grama ({site.url}), site editado pela{" "}
         <Link href={author.url}>{author.name}</Link>, que também exerce a função de encarregado
         pelo tratamento de dados pessoais (a figura que a LGPD chama de encarregado ou DPO). O canal para qualquer assunto de privacidade é o e-mail{" "}
         <a href={`mailto:${author.email}`}>{author.email}</a>.
       </p>
 
       <h2 id="dados-coletados">2. Quais dados são coletados</h2>
-      <h3 id="logs">2.1 Registros de acesso (logs de hospedagem)</h3>
+      <h3 id="logs">2.1 Registros de acesso (logs do servidor)</h3>
       <p>
-        O site é hospedado na Vercel. Como qualquer servidor web, a hospedagem registra dados
-        técnicos de cada requisição: endereço IP, data e hora, página acessada, navegador e sistema
-        operacional (user agent) e a página de origem (referrer). Esses registros servem para manter o
-        site no ar, detectar abusos e diagnosticar erros. Eles são mantidos pela Vercel por prazo
-        curto e não são cruzados com nenhuma outra informação sua.
+        O site fica em um servidor virtual contratado na Hostinger. Como qualquer servidor web, ele
+        pode registrar dados técnicos de cada requisição: endereço IP, data e hora, página acessada,
+        navegador e sistema operacional (user agent) e a página de origem (referrer). Esses
+        registros servem para manter o site no ar, detectar abusos e diagnosticar erros, e não são
+        cruzados com nenhuma outra informação sua.
       </p>
       <h3 id="analytics">2.2 Medição de audiência</h3>
       <p>
-        O site usa duas ferramentas de medição. O Vercel Web Analytics funciona sem cookies e sem
-        identificar pessoas: conta visitas de forma agregada a partir de um identificador temporário
-        derivado da requisição, que não é armazenado no seu dispositivo. O Google Analytics 4 só é
-        carregado se estiver configurado no site e depois da sua escolha no aviso de cookies. Se você aceitar, ele
-        grava cookies próprios (como o _ga) para reconhecer visitas repetidas e medir quais páginas
-        são lidas, com o endereço IP anonimizado. Se você escolher “Só o essencial”, o Google
-        Analytics roda em modo de consentimento negado: não grava cookies nem identificadores no seu
-        navegador e recebe apenas sinais agregados. Não há pixel de rede social.
+        O site usa o Google Analytics 4, carregado depois da sua escolha no aviso de cookies. Se
+        você aceitar, ele grava cookies próprios (como o _ga) para reconhecer visitas repetidas e
+        medir quais páginas são lidas, com o endereço IP anonimizado. Se você escolher “Só o
+        essencial”, o Google Analytics roda em modo de consentimento negado: não grava cookies nem
+        identificadores no seu navegador e recebe apenas sinais agregados. Não há pixel de rede
+        social.
       </p>
       <h3 id="cookies-publicidade">2.3 Cookies de publicidade (Google AdSense)</h3>
       <p>
-        O site é preparado para exibir anúncios do Google AdSense. Quando os anúncios estiverem
-        ativos, o Google e os parceiros dele (incluindo a rede DoubleClick) podem gravar cookies e
+        O código do Google AdSense é carregado em todas as páginas do site. Com ele, o Google e os parceiros dele (incluindo a rede DoubleClick) podem gravar cookies e
         identificadores no seu navegador para exibir anúncios, medir se foram vistos e evitar
         fraude. Com o seu consentimento, esses cookies também são usados para personalizar os
         anúncios com base nas suas visitas a este e a outros sites. Sem consentimento, o site pede ao
@@ -94,7 +89,7 @@ export default function PoliticaPrivacidadePage() {
         Se você mandar um e-mail ou preencher o formulário de contato, o nome, o endereço de e-mail
         e o conteúdo da mensagem são usados só para responder e ficam guardados pelo tempo
         necessário para tratar o pedido. O formulário envia a mensagem por meio do serviço de e-mail
-        Resend, que a entrega à caixa de entrada da redação.
+        da Hostinger, que a entrega à caixa de entrada da redação.
       </p>
       <p>
         O site não pede documentos, dados bancários nem senhas no formulário, e você não deve
@@ -113,14 +108,9 @@ export default function PoliticaPrivacidadePage() {
           </thead>
           <tbody>
             <tr>
-              <td>Logs de hospedagem</td>
+              <td>Logs do servidor</td>
               <td>Legítimo interesse (art. 7º, IX)</td>
               <td>Segurança, disponibilidade e diagnóstico de erros</td>
-            </tr>
-            <tr>
-              <td>Medição de audiência sem cookies (Vercel)</td>
-              <td>Legítimo interesse (art. 7º, IX)</td>
-              <td>Saber quais conteúdos são lidos, de forma agregada</td>
             </tr>
             <tr>
               <td>Cookies do Google Analytics</td>
@@ -148,40 +138,31 @@ export default function PoliticaPrivacidadePage() {
 
       <h2 id="consentimento">4. Como aceitar, recusar ou mudar de ideia sobre cookies</h2>
       <p>
-        Enquanto os anúncios estiverem ativos, na primeira visita aparece um aviso de cookies com as
-        opções de aceitar ou recusar a publicidade personalizada. Nenhum script de anúncio é
-        carregado antes da sua escolha. Para mudar a decisão depois, use o link
-        &quot;Preferências de cookies&quot; no rodapé de qualquer página, que reabre o aviso. Você
-        também pode apagar os cookies pelo próprio navegador e desativar a personalização na sua
-        conta Google, em{" "}
+        Na primeira visita aparece um aviso de cookies com as opções de aceitar ou ficar só com o
+        essencial. O código do Google AdSense carrega junto com a página, mas os anúncios só são
+        personalizados se você aceitar. Sem o aceite, o site pede anúncios não personalizados, que
+        ainda podem usar cookies para medir exibições e evitar fraude. Para mudar a decisão depois,
+        use o link &quot;Preferências de cookies&quot; no rodapé de qualquer página, que reabre o
+        aviso. Você também pode apagar ou bloquear os cookies pelo próprio navegador e desativar a
+        personalização na sua conta Google, em{" "}
         <ExternalLink href="https://adssettings.google.com/">adssettings.google.com</ExternalLink>.
-      </p>
-      <p>
-        Se os anúncios ainda não estiverem ativos, o aviso não aparece, porque não há nenhum cookie
-        de terceiros para consentir.
       </p>
 
       <h2 id="compartilhamento">5. Com quem os dados são compartilhados</h2>
       <ul>
         <li>
-          <strong>Vercel Inc.</strong> (hospedagem, entrega das páginas e medição de audiência): recebe
-          os registros técnicos de acesso.
+          <strong>Hostinger</strong> (servidor do site e envio de e-mail): hospeda os registros de
+          acesso e transporta as mensagens do formulário de contato até a redação.
         </li>
         <li>
-          <strong>Resend</strong> (envio de e-mail): recebe o conteúdo do formulário de contato para
-          entregá-lo à redação.
-        </li>
-        <li>
-          <strong>Google LLC</strong> (Google AdSense e rede DoubleClick): recebe os dados de cookies de
-          publicidade descritos na seção 2.3, quando os anúncios estiverem ativos.
-        </li>
-        <li>
-          <strong>Pexels e Pixabay</strong>: bancos de imagens que servem as fotos de capa dos artigos.
-          Ao carregar uma foto, o seu navegador faz uma requisição direta ao servidor deles, que pode
-          registrar o seu IP como qualquer servidor de imagens. Eles não recebem nenhuma outra
-          informação sua e não usam cookies neste site.
+          <strong>Google LLC</strong> (Google Analytics, Google AdSense e rede DoubleClick): recebe os
+          dados de medição e de publicidade descritos nas seções 2.2 e 2.3.
         </li>
       </ul>
+      <p>
+        As fotos dos artigos são servidas pelo próprio site. Ao clicar em um link para uma loja, como
+        Amazon ou Shopee, você passa a valer pela política de privacidade dela.
+      </p>
       <p>
         O site não vende dados pessoais e não os compartilha com mais ninguém, salvo obrigação legal
         ou ordem de autoridade competente.
@@ -189,15 +170,14 @@ export default function PoliticaPrivacidadePage() {
 
       <h2 id="transferencia-internacional">6. Transferência internacional</h2>
       <p>
-        Vercel, Google, Resend, Pexels e Pixabay operam servidores fora do Brasil, principalmente nos Estados
-        Unidos e na Europa. Isso significa que os dados descritos acima podem ser processados fora do
+        Google e Hostinger mantêm servidores em vários países. Isso significa que os dados descritos acima podem ser processados fora do
         país, com base nas cláusulas contratuais e nos compromissos de proteção de dados desses
         fornecedores, conforme o art. 33 da LGPD.
       </p>
 
       <h2 id="retencao">7. Por quanto tempo os dados ficam guardados</h2>
       <ul>
-        <li>Logs de hospedagem: pelo prazo padrão da Vercel, de curta duração, e depois descartados.</li>
+        <li>Logs do servidor: por prazo curto, e depois descartados.</li>
         <li>Dados de audiência: só de forma agregada, sem identificação individual.</li>
         <li>
           Cookies de publicidade: pelo prazo definido pelo Google em cada cookie, que você pode
@@ -256,7 +236,7 @@ export default function PoliticaPrivacidadePage() {
         dos anúncios, também serão refletidas no aviso de cookies.
       </p>
       <p>
-        Versão desta política: 1 de outubro de 2026. Dúvidas:{" "}
+        Versão desta política: 14 de dezembro de 2026. Dúvidas:{" "}
         <a href={`mailto:${author.email}`}>{author.email}</a>. Veja também os{" "}
         <Link href="/termos-de-uso">termos de uso</Link> e a página{" "}
         <Link href="/publicidade-e-afiliados">publicidade e afiliados</Link>.

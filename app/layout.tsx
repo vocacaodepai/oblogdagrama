@@ -12,7 +12,6 @@ import { author } from "@/lib/author";
 import { safeJsonLd } from "@/lib/seo";
 // lib/consent é módulo de cliente: as constantes usadas no servidor vêm de lib/consentKey.
 import { CONSENT_KEY, CONSENT_VERSION } from "@/lib/consentKey";
-import { Analytics } from "@vercel/analytics/next";
 
 // Fontes self-hosted (OFL), recortadas para o alfabeto latino em woff2: o build não depende da
 // rede do Google Fonts e a página baixa ~180 KB de fonte em vez de ~1,1 MB.
@@ -183,7 +182,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CookieConsent enabled={Boolean(ADSENSE_CLIENT || GA_ID)} />
         <AdSenseLoader client={ADSENSE_CLIENT} />
         <GoogleAnalytics id={GA_ID || undefined} />
-        <Analytics />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: safeJsonLd([organizationJsonLd, websiteJsonLd]) }}

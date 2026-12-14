@@ -25,7 +25,7 @@ export default function SobrePage() {
     >
       <h2 id="o-que-e">O que é o Blog da Grama</h2>
       <p>
-        O {site.name} é escrito pela <Link href={author.url}>{author.name}</Link> para quem tem, vai
+        O Blog da Grama é publicado pela <Link href={author.url}>{author.name}</Link> para quem tem, vai
         plantar ou quer recuperar um gramado. Qual grama escolher, quanto de placa comprar, quando
         adubar, por que a grama amareleou, se a grama sintética compensa, qual cortador levar para
         casa. Aqui a proposta é explicar com calma, em linguagem simples, e dizer com clareza quando
@@ -58,8 +58,7 @@ export default function SobrePage() {
       <p>
         Cada texto parte de fontes técnicas, como a Embrapa, institutos agronômicos, universidades
         públicas, o Ministério da Agricultura e Pecuária e os manuais dos próprios fabricantes. As
-        fontes ficam listadas ao fim do artigo. O texto é escrito, checado e aprovado pela redação,
-        que responde por ele.
+        fontes ficam listadas ao fim do artigo. Os textos são escritos com inteligência artificial e publicados de forma automatizada, e nem todos são lidos por uma pessoa antes de ir ao ar. O site responde pelo que publica e corrige os erros apontados.
       </p>
       <p>
         Um ponto importante, dito com transparência: quando um artigo for revisado por um

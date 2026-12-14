@@ -112,7 +112,7 @@ export default function ContatoPage() {
         <a href={`mailto:${author.email}`}>
           <strong>{author.email}</strong>
         </a>
-        . Não há telefone, WhatsApp nem perfis em redes sociais oficiais do {site.name}. Se alguém
+        . Não há telefone, WhatsApp nem perfis em redes sociais oficiais do Blog da Grama. Se alguém
         falar em nome do site por outro canal, desconfie.
       </p>
       <p>

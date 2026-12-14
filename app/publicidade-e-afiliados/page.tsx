@@ -33,12 +33,12 @@ export default function PublicidadeEAfiliadosPage() {
     >
       <h2 id="como-o-site-se-sustenta">1. Como o site se sustenta</h2>
       <p>
-        O {site.name} não cobra assinatura, não vende curso, suplemento nem tratamento e não tem área paga. A receita vem de
+        O Blog da Grama não cobra assinatura, não vende curso, suplemento nem tratamento e não tem área paga. A receita vem de
         duas fontes:
       </p>
       <ul>
         <li>
-          <strong>Google AdSense</strong> (a ser ativado): anúncios servidos pelo Google nas páginas do
+          <strong>Google AdSense</strong>: anúncios servidos pelo Google nas páginas do
           site. O Google escolhe o anúncio, não a redação. O site recebe uma fração pequena do que o
           anunciante paga.
         </li>
@@ -46,7 +46,7 @@ export default function PublicidadeEAfiliadosPage() {
           <strong>Programa de Associados da Amazon</strong>: nas análises de produto da categoria{" "}
           <Link href="/categoria/produtos">Melhores Produtos</Link>, o link para comprar o produto na Amazon é um
           link de afiliado e pode gerar comissão para o site, sem custo adicional para você. Como
-          Associado da Amazon, o {site.name} ganha com compras qualificadas.
+          Associado da Amazon, o Blog da Grama ganha com compras qualificadas.
         </li>
         <li>
           <strong>Programa de Afiliados da Shopee</strong>: em parte das análises de produto, o botão de compra
@@ -55,15 +55,15 @@ export default function PublicidadeEAfiliadosPage() {
           vendedores; o preço e as condições são os do anúncio no momento da compra.
         </li>
       </ul>
-      <p>Não há conteúdo patrocinado, publieditorial nem &quot;matéria paga&quot;, e não haverá. Como compromisso editorial, também não colocamos anúncio acima do título nem no meio de instruções de segurança, como as de uso de máquinas e produtos químicos.</p>
+      <p>Não há conteúdo patrocinado, publieditorial nem &quot;matéria paga&quot;, e não haverá. Nos blocos de anúncio que o próprio site posiciona, não há anúncio acima do título nem no meio de instruções de segurança, como as de uso de máquinas e produtos químicos.</p>
 
       <h2 id="como-os-anuncios-sao-identificados">2. Como os anúncios são identificados</h2>
       <p>
-        Todo bloco de anúncio é rotulado como &quot;Publicidade&quot; e fica visualmente separado do
-        texto. Anúncios nunca aparecem acima do título da página, nunca se disfarçam de link do
-        conteúdo e não são exibidos em páginas sem conteúdo editorial, como a de contato, a de erro
-        404, a busca e estas páginas institucionais. Quando não há anúncio configurado, não há
-        caixa vazia: o espaço simplesmente não existe.
+        O código do Google AdSense está em todas as páginas. Os blocos que o próprio site posiciona
+        são rotulados como &quot;Publicidade&quot;, ficam separados do texto e não entram na página
+        de contato, na de erro 404, na busca nem nestas páginas institucionais. Anúncios inseridos
+        automaticamente pelo Google seguem o formato e a identificação do próprio Google. Nenhum
+        anúncio deve se passar por link do conteúdo.
       </p>
       <p>
         A redação não vê nem aprova cada anúncio individualmente: eles são escolhidos pelo Google. Se
@@ -74,12 +74,14 @@ export default function PublicidadeEAfiliadosPage() {
 
       <h2 id="afiliados-nao-mudam-a-nota">3. Afiliado não muda nota nem opinião</h2>
       <p>
-        A ordem é sempre esta: primeiro a análise, com nota e opinião fechadas pelos critérios da{" "}
-        <Link href="/politica-editorial">política editorial</Link>; só depois se verifica se o
-        produto tem link de afiliado. Um produto com comissão não ganha nota
-        melhor, não aparece mais vezes e não deixa de ter os contras listados. Um produto sem
-        comissão não deixa de ser recomendado por isso. Se o produto mais indicado para um caso for
-        outro, sem link de afiliado, o texto diz que é esse outro.
+        A nota segue os critérios da <Link href="/politica-editorial">política editorial</Link> e a
+        comissão não entra no cálculo: um produto não ganha nota melhor por pagar mais, e os contras
+        continuam listados.
+      </p>
+      <p>
+        É importante saber que a escolha do que analisar considera onde há link de afiliado. Nos
+        produtos da Shopee, os candidatos vêm da própria plataforma de afiliados. As análises se
+        baseiam em especificações, anúncios e avaliações de compradores, sem teste físico nosso.
       </p>
 
       <h2 id="sinalizacao">4. Como um link de afiliado é sinalizado</h2>
@@ -94,16 +96,13 @@ export default function PublicidadeEAfiliadosPage() {
           <code>noopener</code> por segurança.
         </li>
         <li>
-          O preço informado é o preço público do produto no momento da escrita da análise, sem
-          inflar para justificar a comissão. Preço muda com frequência na Amazon e na Shopee; o valor exato
-          sempre aparece atualizado na própria página do produto.
+          O preço informado é uma referência do momento em que a análise foi escrita. Ele muda com frequência na Amazon e na Shopee: o valor que vale é o da loja na hora da compra.
         </li>
         <li>
           Um link de afiliado só aparece na categoria Melhores Produtos. Nunca em notícia nem fora do contexto de uma análise ou guia de compra de produto.
         </li>
         <li>
-          As imagens usadas nas análises de produto são fotos oficiais divulgadas pelo próprio
-          fabricante em seu site, nunca capturadas da página de venda da Amazon.
+          Nas análises com link da Amazon, as fotos são as divulgadas pelo fabricante. Nas análises da Shopee, são as fotos do anúncio, obtidas pela ferramenta de afiliados. Nos comparativos, o site monta essas fotos lado a lado.
         </li>
       </ul>
 
@@ -161,7 +160,7 @@ export default function PublicidadeEAfiliadosPage() {
       </p>
 
       <p>
-        Versão desta página: 29 de setembro de 2026. Veja também os{" "}
+        Versão desta página: 14 de dezembro de 2026. Veja também os{" "}
         <Link href="/termos-de-uso">termos de uso</Link>.
       </p>
     </InstitutionalPage>
