@@ -10,7 +10,7 @@ import { absoluteUrl, breadcrumbJsonLd, formatDate, metaDescription, safeJsonLd,
  * Data da última revisão dos textos institucionais (sobre, contato, políticas,
  * termos). Aparece em "Atualizado em" e alimenta o lastModified do sitemap.
  */
-export const INSTITUTIONAL_UPDATED = "2026-09-27";
+export const INSTITUTIONAL_UPDATED = "2026-12-14";
 
 /** Caminhos das páginas institucionais, na ordem do rodapé (usado pelo sitemap). */
 export const INSTITUTIONAL_PATHS = [

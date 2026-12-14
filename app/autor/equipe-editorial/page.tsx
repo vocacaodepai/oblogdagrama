@@ -96,9 +96,7 @@ export default function AutorPage() {
               <p>
                 Os textos do Blog da Grama partem de fontes técnicas, como a Embrapa, institutos
                 agronômicos, universidades públicas e manuais de fabricantes, e são escritos em
-                linguagem simples para quem cuida de um gramado. Ferramentas de apoio podem ajudar
-                na organização do rascunho, mas a pauta, a checagem das fontes e a decisão do que
-                entra ou não são sempre da equipe editorial. O site informa e orienta: não faz
+                linguagem simples para quem cuida de um gramado. Eles são escritos com inteligência artificial e publicados de forma automatizada, e nem todos são lidos por uma pessoa antes de ir ao ar. O site informa e orienta: não faz
                 diagnóstico de praga à distância nem receita defensivo.
               </p>
               <p>

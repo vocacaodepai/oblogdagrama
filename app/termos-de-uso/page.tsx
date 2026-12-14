@@ -58,8 +58,7 @@ export default function TermosDeUsoPage() {
       <p>
         Os textos, a marca {site.name}, o logotipo, a identidade visual e o código do site são
         protegidos pela legislação brasileira de direitos autorais (Lei 9.610/1998) e de propriedade
-        industrial. As fotos de capa pertencem aos seus autores e são usadas conforme as licenças do
-        Pexels e do Pixabay, com crédito indicado em cada imagem.
+        industrial. As fotos pertencem aos seus autores, fabricantes ou anunciantes. As de acervos livres são usadas conforme a licença de cada um, com crédito indicado.
       </p>
       <p>Você pode, sem pedir autorização:</p>
       <ul>
@@ -81,8 +80,8 @@ export default function TermosDeUsoPage() {
       <h2 id="links-externos">4. Links para sites de terceiros</h2>
       <p>
         O site linka para fontes de notícias, páginas de órgãos oficiais, instituições de pesquisa e outros sites de
-        terceiros. Esses links existem para dar contexto e permitir que você confira a fonte. O{" "}
-        {site.name} não controla esses sites, não responde pelo conteúdo deles nem pelas suas
+        terceiros. Esses links existem para dar contexto e permitir que você confira a fonte. O
+        Blog da Grama não controla esses sites, não responde pelo conteúdo deles nem pelas suas
         políticas de privacidade, e um link não significa recomendação, exceto quando o texto disser
         isso expressamente.
       </p>
@@ -110,7 +109,7 @@ export default function TermosDeUsoPage() {
       <p>
         O conteúdo é oferecido &quot;como está&quot;, com o cuidado descrito na{" "}
         <Link href="/politica-editorial">política editorial</Link>, mas sem garantia de que esteja
-        completo, atualizado ou livre de erros. Na medida permitida pela lei, o {site.name} e a sua
+        completo, atualizado ou livre de erros. Na medida permitida pela lei, o Blog da Grama e a sua
         redação não respondem por perdas ou danos decorrentes do uso ou da impossibilidade de uso do
         site, de decisões de plantio, compra, instalação ou de qualquer outra natureza tomadas com base no conteúdo, de produtos comprados por meio dos links, de indisponibilidade temporária ou de
         conteúdo de sites de terceiros. Nada nestes termos afasta direitos que o Código de Defesa do

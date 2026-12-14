@@ -260,7 +260,7 @@ export default async function ArticlePage({ params }: { params: Params }) {
                       ·
                     </span>
                     <a href="#fontes" className="transition hover:text-accent">
-                      Baseado em {article.sources.length} {article.sources.length === 1 ? "fonte oficial" : "fontes oficiais"}
+                      Baseado em {article.sources.length} {article.sources.length === 1 ? "fonte consultada" : "fontes consultadas"}
                     </a>
                   </>
                 )}
