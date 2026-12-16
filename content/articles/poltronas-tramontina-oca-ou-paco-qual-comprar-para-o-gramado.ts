@@ -17,21 +17,21 @@ export const article: Article = {
   imageQuery: "armchair garden lawn outdoor",
   seed: 1102,
   coverImage: {
-    url: "/images/products/poltronas-tramontina-oca-paco-capa.jpg",
+    url: "/images/products/poltronas-tramontina-oca-branca-paco-capa.jpg",
     width: 1600,
     height: 840,
     credit: "Tramontina (imagens oficiais dos produtos)",
-    creditUrl: "https://www.tramontina.com.br/poltrona-tramontina-oca-em-polietileno-concreto/92710210.html",
+    creditUrl: "https://www.tramontina.com.br/poltrona-tramontina-oca-em-polietileno-branco/92710010.html",
   },
   kind: "guia",
   author: "Equipe do Blog da Grama",
   keyPoints: [
     "As duas poltronas são de polietileno rotomoldado, pesam 6 kg e suportam 160 kg pela ficha da Tramontina; a Oca tem furo no assento para escoar a água e a ficha da Paco não menciona esse furo.",
     "Pelas fotos oficiais, a base larga da Oca distribui o peso no gramado e os pés da Paco o concentram: é leitura das imagens, não medição, e vale piso firme ou uma base sob qualquer uma das duas.",
-    "A Oca costuma sair mais em conta; mude a poltrona de lugar a cada poucos dias para a grama não amarelar e confira cor e código no anúncio da Amazon.",
+    "As faixas de preço da Oca branca e da Paco se encontram; mude a poltrona de lugar a cada poucos dias para a grama não amarelar e confira cor e código no anúncio da Amazon.",
   ],
   sources: [
-    { label: "Tramontina: poltrona Oca em polietileno concreto (ref. 92710210)", url: "https://www.tramontina.com.br/poltrona-tramontina-oca-em-polietileno-concreto/92710210.html" },
+    { label: "Tramontina: poltrona Oca em polietileno branco (ref. 92710010)", url: "https://www.tramontina.com.br/poltrona-tramontina-oca-em-polietileno-branco/92710010.html" },
     { label: "Tramontina: poltrona Paco em polietileno concreto (ref. 92715210)", url: "https://www.tramontina.com.br/poltrona-tramontina-paco-em-polietileno-concreto/92715210.html" },
   ],
   content: `
@@ -40,7 +40,7 @@ export const article: Article = {
 <p>A análise parte das fichas oficiais da Tramontina, das fotos do fabricante e das avaliações de compradores, sem teste físico nosso. Para montar o canto de descanso sem castigar a grama, vale ler também o guia sobre <a href="/artigos/moveis-e-ombrelone-sobre-a-grama-manchas-e-rodizio">móveis e ombrelone sobre a grama</a>.</p>
 <div class="callout-box"><span class="callout-label">Transparência Amazon</span><p>O Blog da Grama é Associado da Amazon e pode ganhar uma comissão se você comprar pelos botões desta página, sem custo extra para você. O preço do dia aparece ao clicar no botão de compra e muda de vendedor para vendedor. Confira no anúncio a cor e o código do modelo antes de fechar.</p></div>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 
 <h2>O que muda entre a poltrona Oca e a Paco?</h2>
@@ -52,16 +52,16 @@ export const article: Article = {
 </div>
 
 <h2>Poltrona Tramontina Oca: baixa, larga e com furo no assento</h2>
-<figure><img src="/images/products/tramontina-poltrona-oca-concreto-92710210.jpg" alt="Poltrona Tramontina Oca em polietileno cor concreto, baixa e larga, com assento com furo" width="1200" height="1200"><figcaption>Poltrona Tramontina Oca, cor concreto. Imagem oficial do produto, Tramontina.</figcaption></figure>
+<figure><img src="/images/products/tramontina-poltrona-oca-branco-92710010.jpg" alt="Poltrona Tramontina Oca em polietileno branco, baixa e larga, em forma de concha" width="1200" height="1200"><figcaption>Poltrona Tramontina Oca, cor branca. Imagem oficial do produto, Tramontina.</figcaption></figure>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 
-<p>Na <a href="https://www.tramontina.com.br/poltrona-tramontina-oca-em-polietileno-concreto/92710210.html" rel="noopener noreferrer" target="_blank">página oficial da Tramontina</a>, a Oca (ref. 92710210) aparece em polietileno rotomoldado, com 63,5 cm de altura, 69,5 cm de largura, 69,5 cm de comprimento e 6 kg. A carga é de até 160 kg, e a ficha traz o furo no assento para escoar a água. A própria Tramontina orienta não subir no assento.</p>
+<p>Na <a href="https://www.tramontina.com.br/poltrona-tramontina-oca-em-polietileno-branco/92710010.html" rel="noopener noreferrer" target="_blank">página oficial da Tramontina</a>, a Oca branca (ref. 92710010) aparece em polietileno rotomoldado, com 63,5 cm de altura, 69,5 cm de largura, 69,5 cm de comprimento e 6 kg. A carga é de até 160 kg, e a ficha traz o furo no assento para escoar a água. A própria Tramontina orienta não subir no assento.</p>
 <p>Pelas fotos oficiais, a Oca tem um corpo em forma de concha apoiado numa base larga, que parece distribuir o peso numa área maior do chão. Isso é leitura das imagens, não medição nossa. Em tese, um apoio largo marca menos a grama do que quatro pontas finas, mas o gramado molhado ou fofo ainda cede com qualquer móvel parado.</p>
 <p>Como é baixa, a Oca pede uma postura mais relaxada, de quem senta fundo e estica as pernas. Combina com um canto ao lado da <a href="/artigos/area-gourmet-com-gramado-piso-circulacao-e-transicao">área gourmet com gramado</a> ou perto de uma mesa de apoio. Quem tem joelho ou costas sensíveis pode achar o assento baixo para levantar, e vale pensar nisso antes de comprar.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 
 <h2>Poltrona Tramontina Paco: mais alta e apoiada em pés</h2>
@@ -84,7 +84,7 @@ export const article: Article = {
 <tr><th>Item</th><th>Oca</th><th>Paco</th></tr>
 </thead>
 <tbody>
-<tr><td>Referência</td><td>92710210</td><td>92715210</td></tr>
+<tr><td>Referência</td><td>92710010</td><td>92715210</td></tr>
 <tr><td>Material</td><td>Polietileno rotomoldado</td><td>Polietileno rotomoldado</td></tr>
 <tr><td>Carga recomendada</td><td>160 kg</td><td>160 kg</td></tr>
 <tr><td>Altura x largura x comprimento</td><td>63,5 x 69,5 x 69,5 cm</td><td>75 x 58,5 x 54 cm</td></tr>
@@ -101,23 +101,23 @@ export const article: Article = {
 <tr><td>Distribuição do peso na grama</td><td>8,0</td><td>6,5</td></tr>
 <tr><td>Secagem após a chuva</td><td>8,5</td><td>6,5</td></tr>
 <tr><td>Conforto para sentar e levantar</td><td>7,0</td><td>8,0</td></tr>
-<tr><td>Custo-benefício</td><td>8,0</td><td>6,5</td></tr>
+<tr><td>Custo-benefício</td><td>7,5</td><td>7,0</td></tr>
 </tbody>
 </table>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 
 <h2>Variação de preço</h2>
-<p>A poltrona Tramontina Oca costuma variar de R$ 820 a R$ 900. A Paco costuma variar de R$ 955 a R$ 1.190. Pelas faixas, a Oca costuma sair mais em conta e também tem o melhor custo-benefício para quem quer uma poltrona de uso diário no quintal, já que oferece furo no assento e carga igual pela ficha.</p>
-<p>A Paco custa mais e se justifica para quem prefere o assento mais alto e o visual de design italiano. Como a faixa dela é mais larga, a diferença entre o vendedor mais barato e o mais caro chega a algumas centenas de reais, então compensa comparar antes de fechar.</p>
+<p>A poltrona Tramontina Oca branca costuma variar de R$ 1.000 a R$ 1.200. A Paco costuma variar de R$ 955 a R$ 1.190. As faixas se encontram, então o que decide é o uso: para uma poltrona de todo dia no quintal, a Oca leva um pequeno ponto de custo-benefício pelo furo no assento, com a mesma carga pela ficha.</p>
+<p>A Paco se justifica para quem prefere o assento mais alto e o visual de design italiano. Como a faixa dela é um pouco mais larga, a diferença entre o vendedor mais barato e o mais caro chega a algumas centenas de reais, então compensa comparar antes de fechar.</p>
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B07CSH4SDW?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Paco na Amazon agora ↗</a>
 </div>
 <p>O preço sobe com cor menos comum, frete rápido e estoque curto, e cai em promoção de loja. Se a ideia é montar um par ou um conjunto, some o frete de cada peça, porque são objetos grandes. Veja também a <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação das cadeiras Tramontina Iguape, Guarapari e Atalaia</a>, bem mais em conta, caso o orçamento seja apertado.</p>
 <p>Observação: esta faixa de preço foi consultada em lojas e sites da internet, não só na Amazon, e muda por vendedor, região e promoção. O preço do dia aparece ao clicar no botão de compra.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 
 <h2>Poltrona sobre o gramado: o que apoia e o que marca a grama</h2>
@@ -133,14 +133,14 @@ export const article: Article = {
 <p>Para limpar, o caminho comum com polietileno é água e sabão neutro com esponja macia, secando depois. Confira a recomendação de limpeza na página do fabricante antes de usar qualquer produto mais forte, porque cada material reage de um jeito. Ao lavar o piso do canto, tire a poltrona de lá, para a água com sabão não escorrer sobre a grama.</p>
 <div class="callout-box callout-tip"><span class="callout-label">Dica</span><p>A Tramontina orienta não subir no assento e respeitar a carga de 160 kg. Em gramado irregular ou molhado, a poltrona pode inclinar: confira se o apoio está firme antes de sentar, e fique de olho em crianças.</p></div>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 
 <h2>Qual comprar</h2>
-<p>Escolha a <strong>poltrona Tramontina Oca</strong> se quer o furo no assento, a base larga que, pelas fotos, parece espalhar melhor o peso sobre a grama e a faixa de preço mais em conta. Para a maior parte dos quintais com gramado, é a escolha mais equilibrada, e a nota editorial dela neste comparativo é 7,8.</p>
-<p>Escolha a <strong>poltrona Tramontina Paco</strong> se prefere o assento mais alto, o encosto mais alto e o visual de design italiano, e se aceita pagar mais. Nesse caso, planeje um piso ou uma base sob os pés e seque o assento depois da chuva. Para outras peças do canto, veja o <a href="/artigos/review-banco-tramontina-tramandai-branco-para-jardim">banco Tramontina Tramandaí</a> e o comparativo de <a href="/artigos/espreguicadeira-mor-2701-ou-tramontina-leblon-qual-comprar">espreguiçadeiras Mor e Tramontina Leblon</a>.</p>
+<p>Escolha a <strong>poltrona Tramontina Oca</strong> se quer o furo no assento, e a base larga que, pelas fotos, parece espalhar melhor o peso sobre a grama. Para a maior parte dos quintais com gramado, é a escolha mais equilibrada, e a nota editorial dela neste comparativo é 7,8.</p>
+<p>Escolha a <strong>poltrona Tramontina Paco</strong> se prefere o assento mais alto, o encosto mais alto e o visual de design italiano. Nesse caso, planeje um piso ou uma base sob os pés e seque o assento depois da chuva. Para outras peças do canto, veja o <a href="/artigos/review-banco-tramontina-tramandai-branco-para-jardim">banco Tramontina Tramandaí</a> e o comparativo de <a href="/artigos/espreguicadeira-mor-2701-ou-tramontina-leblon-qual-comprar">espreguiçadeiras Mor e Tramontina Leblon</a>.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076KDJJ9V?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>
 </div>
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B07CSH4SDW?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Paco na Amazon agora ↗</a>
@@ -148,10 +148,10 @@ export const article: Article = {
 
 `,
   faq: [
-    { question: "Qual poltrona Tramontina é melhor para o quintal, Oca ou Paco?", answer: "Pelas fichas, as duas têm carga de 160 kg e 6 kg de peso. A Oca tem furo no assento e base larga nas fotos, e costuma sair mais em conta. A Paco é mais alta e custa mais. Para gramado, a Oca leva vantagem em secagem e apoio." },
+    { question: "Qual poltrona Tramontina é melhor para o quintal, Oca ou Paco?", answer: "Pelas fichas, as duas têm carga de 160 kg e 6 kg de peso. A Oca tem furo no assento e base larga nas fotos, e tem faixa de preço parecida com a da Paco, que é mais alta. Para gramado, a Oca leva vantagem em secagem e apoio." },
     { question: "A poltrona de polietileno estraga a grama?", answer: "O peso e o móvel parado por muitos dias deixam a grama embaixo mais clara, por falta de luz e pisoteio. Mudar a poltrona de lugar a cada poucos dias, levantar em vez de arrastar e usar piso firme ou base sob o móvel reduz o problema." },
     { question: "A poltrona Paco tem furo para escoar a água?", answer: "A ficha oficial da Tramontina para a Paco não menciona furo de escoamento, então não dá para afirmar que tenha. A Oca cita o furo no assento. Se a sua poltrona vai à chuva, seque o assento depois e confira o anúncio." },
     { question: "Quanto peso a poltrona Oca e a Paco suportam?", answer: "As duas têm carga recomendada de até 160 kg, segundo as fichas da Tramontina, que também orienta não subir no assento. Respeite o limite e confira se o apoio está firme, principalmente em gramado irregular ou molhado." },
-    { question: "Qual poltrona costuma sair mais em conta?", answer: "Na faixa de mercado consultada, a Oca costuma variar de R$ 820 a R$ 900 e a Paco, de R$ 955 a R$ 1.190. O preço muda por vendedor, cor e promoção, e o valor do dia aparece ao clicar no botão de compra." },
+    { question: "Qual poltrona costuma sair mais em conta?", answer: "Na faixa de mercado consultada, a Oca branca costuma variar de R$ 1.000 a R$ 1.200 e a Paco, de R$ 955 a R$ 1.190. O preço muda por vendedor, cor e promoção, e o valor do dia aparece ao clicar no botão de compra." },
   ],
 };

@@ -73,12 +73,12 @@ export const article: Article = {
 <h2>Mor Bora Bora 3 m com base (009169): braço lateral</h2>
 <figure><img src="/images/products/ombrelone-mor-borabora-009169.jpg" alt="Ombrelone Mor Bora Bora 3 m azul com braço lateral e base em cruz, código 009169" width="800" height="800"><figcaption>Ombrelone Mor Bora Bora 3 m Azul com base, código 009169. Imagem oficial do produto, Mor.</figcaption></figure>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B098BP1FRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B099SB3ZRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
 </div>
 <p>O <a href="https://www.morlife.com.br/ombrelone-bora-bora-30m-azul-padrao-009169/p" rel="noopener noreferrer" target="_blank">Bora Bora 009169</a> é de aço, com poliéster FPS 35, 3 m de diâmetro, manivela e trava, e acompanha a base. A página não informa o tipo nem o peso da base, então não dá para dizer o quanto ela segura.</p>
 <p>É um modelo de braço lateral: na foto, o mastro fica fora do centro, e a base em cruz fica sob ele. Isso libera o espaço debaixo do tecido, porque não há haste no meio da mesa. Para o gramado, a base em cruz apoia sobre uma área maior do chão, mas também cobre mais grama. Observe a marca que ela deixa.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B098BP1FRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B099SB3ZRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
 </div>
 <p>Com 3 m, a sombra é maior, e o tecido também pega mais ar. Quem tem quintal aberto deve pensar duas vezes antes de deixá-lo aberto sem ninguém por perto. Se o espaço do jardim for pequeno, o de 2,4 m tende a se encaixar melhor.</p>
 
@@ -122,7 +122,7 @@ export const article: Article = {
 <p>Três hábitos ajudam. Primeiro, não deixe o ombrelone fechado em cima da grama por dias: guarde-o ou apoie a base em piso firme. Segundo, mude o ponto de lugar de tempos em tempos, para a sombra não cair sempre no mesmo trecho. Terceiro, evite que o pisoteio sob a mesa vire uma <a href="/artigos/trilhas-no-gramado-pisoteio-e-compactacao">trilha compactada</a>.</p>
 <p>Sobre o gramado ficam o ombrelone aberto e a mesa por algumas horas. Não ficam a base parada por dias nem o tecido molhado dobrado sobre a grama. Um <a href="/artigos/caminho-de-pedra-no-gramado-como-fazer-sem-matar-a-grama">caminho de pedra</a> ou um <a href="/artigos/deck-de-madeira-no-jardim-com-gramado-como-integrar">deck integrado ao gramado</a> resolve o apoio. Perto da piscina, veja o texto sobre <a href="/artigos/jardim-com-gramado-e-piscina-ideias-e-cuidados">gramado e piscina</a>.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B098BP1FRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B099SB3ZRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
 </div>
 
 <h2>Variação de preço</h2>
@@ -141,7 +141,7 @@ export const article: Article = {
   <a href="https://www.amazon.com.br/dp/B098BQ6QKX?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Aço com Manivela na Amazon agora ↗</a>
 </div>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B098BP1FRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B099SB3ZRT?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ombrelone Mor Bora Bora 3 m na Amazon agora ↗</a>
 </div>
 `,
   faq: [
