@@ -23,6 +23,7 @@ export const article: Article = {
     credit: "Tramontina (imagem oficial do produto)",
     creditUrl: "https://www.tramontina.com.br/enrolador-de-mangueira-tramontina-com-rodinhas/78595000.html",
   },
+  store: "shopee",
   kind: "review",
   author: "Equipe do Blog da Grama",
   keyPoints: [
@@ -55,9 +56,9 @@ export const article: Article = {
     price: "aprox. R$ 140 a R$ 300 (varia)",
     bestFor:
       "Quem tem gramado com mais de um ponto de rega, usa mangueira longa de 1/2 polegada e quer guardar o rolo sem nó.",
-    url: "https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20",
+    url: "https://s.shopee.com.br/8po7jBfAvZ",
     affiliate: true,
-    ctaLabel: "Comprar Enrolador Tramontina com Rodinhas na Amazon agora",
+    ctaLabel: "Comprar Enrolador Tramontina com Rodinhas na Shopee agora",
   },
   sources: [
     {
@@ -78,7 +79,7 @@ export const article: Article = {
 <p>Nossa nota é 7,4 de 10: um carrinho simples e leve, com boa avaliação de compradores, mas que não traz mangueira e pede cuidado com os engates. A análise parte da <a href="https://www.tramontina.com.br/enrolador-de-mangueira-tramontina-com-rodinhas/78595000.html" rel="noopener noreferrer" target="_blank">página oficial da Tramontina</a>, do manual de montagem e de avaliações publicadas em lojas. Não houve teste físico nosso.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h2>O que é o enrolador de mangueira com rodinhas da Tramontina?</h2>
@@ -88,7 +89,7 @@ export const article: Article = {
 <p>Quem está em dúvida entre este modelo e as versões sem rodas da mesma marca pode ver o comparativo de <a href="/artigos/comparativo-carrinho-enrolador-de-mangueira">carrinho enrolador de mangueira ou suporte de parede</a>, que coloca o enrolador fixo e o gancho lado a lado.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h2>Ficha técnica: medidas, peso e capacidade</h2>
@@ -108,7 +109,7 @@ export const article: Article = {
 <p>Há um peso que a ficha não mostra: o da água. Pela conta de volume, 55 metros de mangueira com 12,7 mm de diâmetro interno guardam perto de 7 litros. Somados ao próprio PVC, explicam por que um rolo cheio parece bem mais pesado do que os 3,11 kg do carrinho.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h2>Como montar e ligar a mangueira no carretel</h2>
@@ -125,7 +126,7 @@ export const article: Article = {
 <figure><img src="/images/products/tramontina-enrolador-rodinhas-78595000-lateral.jpg" alt="Lado direito do enrolador Tramontina 78595000 com o bico laranja de entrada de água no centro do carretel" width="1200" height="1200" /><figcaption>Lado de entrada de água no centro do carretel. Foto: Tramontina (imagem oficial do produto).</figcaption></figure>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h2>Como ele se comporta no gramado?</h2>
@@ -133,17 +134,17 @@ export const article: Article = {
 <p>As rodas são pequenas e estreitas, como mostram as fotos oficiais. Em piso e solo firme o deslocamento tende a ser mais fácil, enquanto em grama encharcada ou terra fofa elas podem afundar e marcar o caminho. Depois de chuva forte, prefira o piso ou espere drenar, e varie o trajeto para não repetir o problema das <a href="/artigos/trilhas-no-gramado-pisoteio-e-compactacao">trilhas por pisoteio no gramado</a>.</p>
 <figure><img src="/images/products/tramontina-enrolador-rodinhas-78595000-jardim.jpg" alt="Enrolador Tramontina com mangueira verde apoiado em caminho de pedra ao lado da grama" width="1200" height="1200" /><figcaption>Carrinho apoiado em caminho de pedra ao lado do gramado. Foto: Tramontina (imagem oficial do produto).</figcaption></figure>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 <p>Não deixe o carrinho parado sobre a grama por dias. Os pés e as rodas fazem pressão e sombra no mesmo ponto, e a folha amarelece ali. Guarde em piso, de preferência à sombra, com a mangueira escoada, como sugere o guia de <a href="/artigos/como-limpar-e-guardar-ferramentas-de-jardim">limpeza e guarda de ferramentas de jardim</a>.</p>
 <p>O carrinho não muda quanto de água a grama recebe. Para acertar horário e quantidade, use o guia de <a href="/artigos/como-regar-a-grama-frequencia-horario-e-quantidade">frequência e horário de rega</a> e meça com o <a href="/artigos/teste-das-latas-como-medir-a-rega-do-gramado">teste das latas</a>. Em período de restrição, confira o que fazer no <a href="/artigos/gramado-em-epoca-de-racionamento-de-agua-o-que-fazer">gramado em época de racionamento</a>.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h2>O que dizem as avaliações de compradores</h2>
-<p>Na Amazon Brasil, o anúncio do carrinho de 55 metros reunia média de 4,6 de 5 em mais de 1.700 avaliações, e a loja da própria Tramontina exibia 4,9 de 5. Notas assim indicam satisfação geral, mas mudam com o tempo e podem juntar compras de perfis bem diferentes. Entre os elogios que encontramos estão a montagem simples e a mangueira organizada.</p>
+<p>O anúncio da Shopee usado nos botões mostrava nota 4,9 com 17 vendas na consulta, e a loja da própria Tramontina exibia 4,9 de 5. Notas assim indicam satisfação geral, mas mudam com o tempo e podem juntar compras de perfis bem diferentes. Entre os elogios que encontramos estão a montagem simples e a mangueira organizada.</p>
 <p>As queixas também ajudam a decidir. Em relatos publicados em lojas, há quem aponte vazamento no engate ao enrolar com a água aberta, mangueira que dobra na entrada do carretel e reduz o fluxo, e rodas ou pés plásticos considerados frágeis. São opiniões individuais, sem medição nossa.</p>
 <div class="callout-box callout-tip"><span class="callout-label">Dica</span><p>Feche a torneira e alivie a pressão no esguicho antes de enrolar. Gire a manivela sem forçar e ajeite a mangueira na primeira volta, para ela não dobrar na saída do carretel.</p></div>
 
@@ -151,7 +152,7 @@ export const article: Article = {
 <p>Pesam a favor a capacidade para mangueira longa, o peso baixo do conjunto vazio, as rodas, os engates incluídos e o histórico de avaliações. Pesam contra a falta de mangueira, o espaço de quase 87 cm de altura, a garantia curta citada na ficha e os relatos sobre engate e rodas.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <ul class="checklist">
@@ -167,7 +168,7 @@ export const article: Article = {
 <p>Não vale para o corredor estreito com torneira ao lado do único canteiro. Ali um gancho fixo ocupa menos, como as opções de <a href="/artigos/suporte-de-mangueira-shopee-aco-ou-modelo-passaros">suporte de mangueira de parede</a>. Terreno com degraus, desnível forte ou barro constante também atrapalha rodas pequenas.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h3>Quando chamar um profissional</h3>
@@ -176,18 +177,18 @@ export const article: Article = {
 <h2>Variação de preço</h2>
 <p>O enrolador Tramontina 78595000 costuma variar de R$ 140 a R$ 300 nas lojas consultadas, entre a loja da fabricante, varejistas de ferramentas como a <a href="https://www.dutramaquinas.com.br/p/enrolador-para-mangueira-de-1-2-capacidade-ate-55-m-com-rodinhas-78595-000" rel="noopener noreferrer" target="_blank">Dutra Máquinas</a> e marketplaces. Alguns vendedores passam dessa faixa, e kits com mangueira custam mais.</p>
 <p>O que muda o valor é o vendedor, o frete, a promoção e o que vai na caixa. Para o custo-benefício, some o carrinho, a mangueira e o trecho de ligação com a torneira. Confirme no anúncio a referência 78595000 e a versão com rodinhas, já que a marca tem um modelo fixo parecido.</p>
-<p>O preço do dia aparece ao clicar no botão de compra. Observação: esta faixa de preço foi consultada em lojas e sites da internet, não só na Amazon, e muda por vendedor, região e promoção.</p>
+<p>O preço do dia aparece ao clicar no botão de compra. Observação: esta faixa de preço foi consultada em lojas e sites da internet, não só na loja do botão, e muda por vendedor, região e promoção.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 
 <h3>Nota final: 7,4 de 10</h3>
 <p>Desempenho leva 7,4 pela capacidade de referência e pela mobilidade. Facilidade de uso fica em 7,3: a manivela organiza o rolo, mas as duas ligações pedem atenção. Durabilidade recebe 6,8 por causa da garantia legal e das queixas sobre rodas e engate.</p>
-<p>Preço leva 7,4, considerando os acessórios incluídos, e avaliações reais recebe 8,1 pelo volume de opiniões favoráveis. Antes de comprar, meça a sua mangueira, escolha onde o carrinho vai dormir e veja a <a href="/artigos/review-tramontina-mangueira-flex-20-m-79172200">análise da mangueira Flex de 20 metros</a> se ainda faltar o principal. Para mais opções de equipamento, siga para a categoria <a href="/categoria/produtos">Melhores Produtos</a>.</p>
+<p>Preço leva 7,4, considerando os acessórios incluídos, e avaliações reais recebe 8,1 pelas notas altas dos compradores. Antes de comprar, meça a sua mangueira, escolha onde o carrinho vai dormir e veja a <a href="/artigos/review-tramontina-mangueira-flex-20-m-79172200">análise da mangueira Flex de 20 metros</a> se ainda faltar o principal. Para mais opções de equipamento, siga para a categoria <a href="/categoria/produtos">Melhores Produtos</a>.</p>
 
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B076M6PG45?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Amazon agora ↗</a>
+  <a href="https://s.shopee.com.br/8po7jBfAvZ" rel="sponsored noopener noreferrer" target="_blank">Comprar Enrolador Tramontina com Rodinhas na Shopee agora ↗</a>
 </div>
 `,
   faq: [
