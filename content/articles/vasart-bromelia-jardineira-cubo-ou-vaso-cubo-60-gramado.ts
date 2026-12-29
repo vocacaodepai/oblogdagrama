@@ -54,7 +54,7 @@ export const article: Article = {
 <p>O desenho de caixa reta combina com muro, deck e borda de piso, e a página diz que as peças da linha Cubo se encaixam umas nas outras. Como tem só 20 cm de largura, a faixa que ela cobre é estreita, o que ajuda a não tomar muito espaço de quem circula perto do gramado.</p>
 <figure><img src="/images/products/vasart-jardineira-cubo-100x20.jpg" alt="Jardineira Vasart Cubo 100x20 em polietileno" width="954" height="954"><figcaption>Jardineira Vasart Cubo 100x20. Imagem oficial do produto, Vasart (a cor da foto pode diferir da cor do anúncio).</figcaption></figure>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B0CFM7295H?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0CFM8WYN9?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
 </div>
 <h2>Vaso Cubo 60x60: o que a ficha informa</h2>
 <p>O Cubo 60x60 é um cubo de 60 cm de aresta, com 7,5 kg vazio. Pela <a href="https://www.vasart.com.br/produto/vaso-cubo-fosco-60x60cm-150282" rel="noopener noreferrer" target="_blank">ficha oficial</a>, é de polietileno rotomoldado, serve para uso interno e externo, tem garantia de 5 anos e não tem furo de drenagem. A página não informa o volume, e as cores são Antique Camurça, Antique Cimento, Antique Preto e Rusty; o anúncio que usamos é o da cor Antique Preto.</p>
@@ -89,7 +89,7 @@ export const article: Article = {
 <p>Por isso, o lugar mais seguro é fora da grama: sobre piso, deck, pedra ou um leito de cascalho. O artigo sobre <a href="/artigos/pedras-e-cascalho-com-gramado-como-combinar-no-jardim">pedras e cascalho com gramado</a> mostra como montar essa transição, e o de <a href="/artigos/deck-de-madeira-no-jardim-com-gramado-como-integrar">deck de madeira no jardim com gramado</a> trata do apoio sobre madeira. A jardineira Cubo, por ser reta e baixa, assenta bem sobre a borda do piso, e os guias de <a href="/artigos/bordas-e-canteiros-do-gramado-como-separar">bordas e canteiros do gramado</a> e de <a href="/artigos/gramado-encostado-no-muro-sombra-umidade-e-rodape">gramado encostado no muro</a> ajudam a definir onde a grama termina.</p>
 <p>Se a peça precisar mesmo ficar sobre a grama, gire e mude de lugar de tempos em tempos, como explica o texto sobre <a href="/artigos/moveis-e-ombrelone-sobre-a-grama-manchas-e-rodizio">móveis e ombrelone sobre a grama</a>. O Bromélia, por ser o mais leve dos vasos, é o único que se presta bem a esse rodízio.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B0CFM7295H?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0CFM8WYN9?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
 </div>
 <p>As cores neutras da linha Cubo (camurça, cimento, preto) ficam bem ao lado do verde sem competir com ele, e o Bromélia em tom rusty dá um contraste quente. Em quintal pequeno, um Bromélia no canto de um piso já muda o ambiente, como mostra o guia de <a href="/artigos/jardim-pequeno-com-gramado-ideias-para-aproveitar-o-espaco">jardim pequeno com gramado</a>. Para linhas de plantas junto de uma parede, o artigo <a href="/artigos/gramado-com-canteiro-de-arbustos-e-forracao-como-combinar">canteiro de arbustos e forração</a> mostra como combinar espécies.</p>
 <p>Para a noite, combine com a <a href="/artigos/iluminacao-de-jardim-gramado-balizadores-spots">iluminação de jardim com balizadores e spots</a>, e para quem pisa muito no caminho, o texto sobre <a href="/artigos/trilhas-no-gramado-pisoteio-e-compactacao">trilhas no gramado</a> ajuda a deixar o vaso fora da rota. Quem quer comparar com peças de outra marca pode ver a <a href="/artigos/floreira-vaso-tramontina-jardim-gramado">floreira Andaluz e o vaso Egípcio da Tramontina</a> e o <a href="/artigos/kit-jardineiras-plasticas-shopee-gramado">kit de jardineiras plásticas da Shopee</a>.</p>
@@ -105,7 +105,7 @@ export const article: Article = {
 <p>A drenagem muda o que acontece com o gramado. O Cubo 60x60 não tem furo: a água da rega acumula e pode encharcar a raiz, e furar a peça por conta própria é decisão sua, que a ficha não prevê. Nas outras duas, a ficha não informa; se tiver furo, a água escorre sempre para o mesmo ponto, e sobre a grama isso molha demais um trecho só. Sobre piso, vale um pequeno calço para a água sair, e a <a href="/artigos/como-regar-a-grama-frequencia-horario-e-quantidade">rega do gramado</a> deve considerar esse respingo perto do vaso.</p>
 <p>Perto de piscina, de área de brincar e de pets, estabilidade conta: o <a href="/artigos/jardim-com-gramado-e-piscina-ideias-e-cuidados">jardim com piscina</a> e o <a href="/artigos/jardim-pet-friendly-com-gramado-ideias-e-cuidados">jardim pet-friendly</a> pedem peças difíceis de tombar, e o Cubo 60x60, por ser largo e pesado, leva vantagem nesse ponto.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B0CFM7295H?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0CFM8WYN9?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
 </div>
 <h2>Variação de preço</h2>
 <p>O vaso Bromélia 32x32 costuma variar de R$ 55 a R$ 100. A jardineira Cubo 100x20 costuma variar de R$ 205 a R$ 300. O vaso Cubo 60x60 costuma variar de R$ 480 a R$ 800, uma faixa larga porque o preço muda bastante entre a cor e o vendedor.</p>
@@ -122,7 +122,7 @@ export const article: Article = {
   <a href="https://www.amazon.com.br/dp/B07KY3MY6M?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Vaso Bromélia 32x32 na Amazon agora ↗</a>
 </div>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B0CFM7295H?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0CFM8WYN9?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Jardineira Cubo 100x20 na Amazon agora ↗</a>
 </div>
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B08ZHFCBFD?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Vaso Cubo 60x60 na Amazon agora ↗</a>
