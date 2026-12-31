@@ -157,7 +157,7 @@ export const article: Article = {
 
 <h2>Nota e veredito</h2>
 <p>A nota é 7,4 de 10. O desempenho (7,5) acompanha a ficha: 182 kg, braços, polipropileno virgem com proteção UV e pilha para guardar. A facilidade (8,5) vem do peso de 2,45 kg e da limpeza simples. A durabilidade (6,5) fica cautelosa porque a ficha não traz vida útil e a garantia é de 90 dias. O preço (8,5) é o ponto forte, pela faixa baixa. As avaliações reais (6,0) pesam pouco a favor porque o anúncio tem poucas notas.</p>
-<p>Para um quintal com gramado, ela funciona bem como poltrona de festa e de uso eventual, com rodízio de lugar ou sobre piso firme. Para uso diário prolongado, vale pensar numa peça mais confortável. A <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação das cadeiras Tramontina Iguape, Guarapari e Atalaia</a> mostra mais opções de cadeira plástica.</p>
+<p>Para um quintal com gramado, ela funciona bem como poltrona de festa e de uso eventual, com rodízio de lugar ou sobre piso firme. Para uso diário prolongado, vale pensar numa peça mais confortável. A <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação das cadeiras Tramontina Iguape, Diana e Atalaia</a> mostra mais opções de cadeira plástica.</p>
 
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B076BC7S7L?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Mor na Amazon agora ↗</a>

@@ -104,7 +104,7 @@ export const article: Article = {
 
 <h2>Pontos fortes e limites do modelo</h2>
 <p>O ponto mais forte é a relação entre carga e peso. A ficha informa 182 kg num corpo de 2,5 kg, e isso é bastante para uma cadeira de plástico com braços. Os braços ajudam quem tem dificuldade para levantar, e o furo de escoamento evita água parada no assento depois da chuva ou da lavagem.</p>
-<p>A pilha de até 40 peças ajuda quem monta festa no quintal ou área de churrasqueira com muitos convidados. O polipropileno não enferruja nem apodrece, e a limpeza é com sabão neutro e esponja macia, secando com pano macio para evitar manchas, segundo a ficha. A <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação entre as cadeiras Iguape, Guarapari e Atalaia</a> mostra outras opções da mesma marca com carga menor.</p>
+<p>A pilha de até 40 peças ajuda quem monta festa no quintal ou área de churrasqueira com muitos convidados. O polipropileno não enferruja nem apodrece, e a limpeza é com sabão neutro e esponja macia, secando com pano macio para evitar manchas, segundo a ficha. A <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação entre as cadeiras Iguape, Diana e Atalaia</a> mostra outras opções da mesma marca.</p>
 <p>Entre os limites, o branco mostra terra e mancha de grama com facilidade, e a ficha não traz dado de resistência ao sol ou vida útil, então não se prometa durabilidade. Também não há almofada nem encosto ajustável: para ficar horas sentado, o conforto vai depender de quem senta. E a peça é monobloco, sem como trocar um braço ou um pé se quebrar.</p>
 
 <div class="buy-btn">

@@ -139,7 +139,7 @@ export const article: Article = {
 <p><strong>Festa, almoço de domingo e mesa de buffet no gramado:</strong> a mesa de 1,80 m da New Business. É a que recomendamos, com nota 7,6, pelo tamanho, pela carga de 150 kg anunciada, pela nota 4,9 e pelas 728 vendas. Confira no anúncio o material do tampo e o trinco das pernas.</p>
 <p><strong>Montar e desmontar toda semana e mudar de lugar no gramado:</strong> a mesa de alumínio da LuvinCo, mais leve, em um dos três tamanhos. Veja a carga na descrição antes de usar com peso.</p>
 <p><strong>Quintal pequeno, lanche e jogo:</strong> a mesa de 1,20 m da Ordez, que cabe em espaço curto e guarda fácil.</p>
-<p><strong>Móvel fixo para uso diário:</strong> nenhuma das três foi feita para ficar ao tempo. Veja mesa e cadeiras de jardim, como as <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">cadeiras Tramontina Iguape, Guarapari ou Atalaia</a>.</p>
+<p><strong>Móvel fixo para uso diário:</strong> nenhuma das três foi feita para ficar ao tempo. Veja mesa e cadeiras de jardim, como as <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">cadeiras Tramontina Iguape, Diana ou Atalaia</a>.</p>
 <div class="buy-btn">
   <a href="https://s.shopee.com.br/6L5xCjojgj" rel="sponsored noopener noreferrer" target="_blank">Comprar Mesa New Business 1,80 m na Shopee agora ↗</a>
 </div>
