@@ -13,6 +13,7 @@ export const article: Article = {
   productSubcategory: "iluminacao-jardim",
   productScore: 8.1,
   date: "2026-11-09",
+  updated: "2026-12-31",
   readTime: 8,
   imageQuery: "garden pathway lights night lawn",
   seed: 3878,
@@ -28,7 +29,7 @@ export const article: Article = {
   keyPoints: [
     "O Avant Hummer é um espeto de 5 W com foco articulado de 38 graus para destacar árvore e canteiro; o Taschibra Circolare é um poste de 30 cm e 8 W que ilumina em 270 graus para marcar caminho e borda.",
     "Os dois são de 100 a 240 V, IP65 e dependem de fiação e tomada externa, então a instalação segura pede eletricista e cabo protegido, longe da lâmina do cortador e do fio do aparador.",
-    "Pela faixa de mercado, o Hummer costuma sair bem mais em conta; o Circolare custa mais, mas cobre um trecho maior com luz difusa e fica de pé sozinho na borda do gramado.",
+    "O botão do Hummer leva a um kit com 2 espetos, que pela faixa de mercado costuma sair mais em conta que um único Circolare; o poste custa mais, mas cobre um trecho maior com luz difusa e fica de pé sozinho na borda do gramado.",
   ],
   sources: [
     { label: "Avant: página do Espeto Hummer IP65", url: "https://avantlux.com.br/produtos/espeto-hummer-ip65/" },
@@ -40,7 +41,7 @@ export const article: Article = {
 <p>Esta análise parte das fichas oficiais dos fabricantes e das avaliações de compradores, sem teste físico nosso. Se ainda está desenhando o quintal, vale ler antes o guia de <a href="/artigos/iluminacao-de-jardim-gramado-balizadores-spots">balizadores e spots no jardim com gramado</a>.</p>
 <div class="callout-box"><span class="callout-label">Transparência Amazon</span><p>O Blog da Grama é Associado da Amazon e pode ganhar uma comissão se você comprar pelos botões desta página, sem custo extra para você. O preço do dia aparece ao clicar no botão de compra e muda por vendedor. Confira no anúncio a cor da luz e a voltagem antes de fechar.</p></div>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B079B3H5X6?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Avant Hummer na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0FV52J1RC?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Kit 2 Avant Hummer na Amazon agora ↗</a>
 </div>
 
 <h2>Espeto de foco ou poste balizador: o que muda no gramado?</h2>
@@ -51,17 +52,18 @@ export const article: Article = {
 </div>
 
 <h2>Avant Hummer: espeto de 5 W com foco articulado</h2>
-<figure><img src="/images/products/avant-espeto-hummer-159010578.jpg" alt="Espeto de jardim Avant Hummer preto com cabeça articulada e lente acesa em luz quente" width="800" height="800"><figcaption>Espeto Avant Hummer IP65. Imagem oficial do produto, Avant.</figcaption></figure>
+<figure><img src="/images/products/avant-espeto-hummer-159010578.jpg" alt="Espeto de jardim Avant Hummer preto com cabeça articulada e lente acesa em luz quente" width="800" height="800"><figcaption>Espeto Avant Hummer IP65 (o kit traz 2). Imagem oficial do produto, Avant.</figcaption></figure>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B079B3H5X6?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Avant Hummer na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0FV52J1RC?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Kit 2 Avant Hummer na Amazon agora ↗</a>
 </div>
 
 <p>Na <a href="https://avantlux.com.br/produtos/espeto-hummer-ip65/" rel="noopener noreferrer" target="_blank">página oficial da Avant</a> e na <a href="https://avantlux.com.br/wp-content/uploads/2021/12/espeto-hummer-led-avant.pdf" rel="noopener noreferrer" target="_blank">ficha técnica</a>, o código 159010578 corresponde ao Hummer de 5 W em 3000K (luz amarela, quente), com 400 lm, ângulo de abertura de 38 graus e IRC acima de 70. O corpo é de polipropileno, a lente é de policarbonato, o índice de proteção é IP65 e a tensão é bivolt, de 100 V a 240 V. A garantia informada no site é de 1 ano.</p>
 <p>O cabo é do tipo PP, de duplo isolamento, e a articulação deixa você apontar o foco depois de cravar o espeto. A luz quente destaca bem folhagem e tronco, e mal ilumina o piso, então ele não substitui a luz de caminho. A ficha não informa o comprimento do cabo, por isso confira no anúncio antes de calcular a distância até a tomada.</p>
 <p>Um ponto de atenção: o site da Avant lista seis cores de luz para o mesmo modelo, cada uma com um código, e o anúncio da Amazon pode mostrar outra. Este texto fala só da versão amarela, 3000K.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B079B3H5X6?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Avant Hummer na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0FV52J1RC?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Kit 2 Avant Hummer na Amazon agora ↗</a>
 </div>
+<p>O anúncio que usamos é um kit com 2 espetos Avant de 5 W, 3000K, 38 graus e IP65. O título dele não traz o nome Hummer nem o código, mas esses dados e o desenho da foto batem com o modelo. Confira na página se chegam as duas unidades.</p>
 
 <h2>Taschibra Circolare: poste de 30 cm e 8 W</h2>
 <figure><img src="/images/products/taschibra-circolare-30cm-15100115.jpg" alt="Poste balizador Taschibra Circolare preto de 30 cm com haste de espeto para cravar no solo" width="800" height="800"><figcaption>Poste balizador Taschibra Circolare 30 cm. Imagem oficial do produto, Taschibra.</figcaption></figure>
@@ -106,11 +108,11 @@ export const article: Article = {
 </tbody>
 </table>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B079B3H5X6?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Avant Hummer na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0FV52J1RC?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Kit 2 Avant Hummer na Amazon agora ↗</a>
 </div>
 
 <h2>Variação de preço</h2>
-<p>O espeto Avant Hummer costuma variar de R$ 30 a R$ 55, conforme a cor da luz, o vendedor e o frete. O poste Taschibra Circolare 30 cm costuma variar de R$ 100 a R$ 140, com a versão vendida direto pela fabricante no topo da faixa. Pelas faixas, o Hummer costuma sair bem mais em conta e tem o melhor custo-benefício por ponto de luz.</p>
+<p>O kit com 2 espetos Avant Hummer costuma variar de R$ 55 a R$ 75, conforme o vendedor e o frete. O poste Taschibra Circolare 30 cm costuma variar de R$ 100 a R$ 140, com a versão vendida direto pela fabricante no topo da faixa. Pelas faixas, os dois espetos juntos costumam sair mais em conta que um poste, e o Hummer tem o melhor custo-benefício por ponto de luz.</p>
 <p>O Circolare custa mais por unidade, mas cobre um trecho maior com luz difusa, e o preço sobe ou desce com a cor da luz, o vendedor e as promoções. Quem quer iluminar uma borda inteira pode comparar o custo por metro, já que são necessárias várias peças dos dois tipos.</p>
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B0F5XVPX7Z?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Taschibra Circolare na Amazon agora ↗</a>
@@ -123,7 +125,7 @@ export const article: Article = {
 <p>O erro mais comum é puxar o cabo por cima da grama. Na hora de cortar, a lâmina do cortador ou o fio do aparador pega o cabo e pode ferir quem opera. Passe a fiação por dentro de eletroduto enterrado, em vala fora do trajeto do corte, e marque cada ponto de luz antes de passar a máquina.</p>
 <p>Antes de cortar, desligue e desconecte a máquina para qualquer ajuste, confira onde ficam as luzes e use óculos e calçado fechado. As dicas de altura e frequência estão em <a href="/artigos/altura-de-corte-da-grama-quanto-cortar-sem-estressar">altura de corte da grama</a>, e o cuidado com a máquina em <a href="/artigos/como-cortar-grama-em-declive-com-seguranca">cortar grama em declive com segurança</a>.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B079B3H5X6?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Avant Hummer na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0FV52J1RC?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Kit 2 Avant Hummer na Amazon agora ↗</a>
 </div>
 
 <h2>O que fica sobre o gramado e o que não fica</h2>
@@ -135,10 +137,10 @@ export const article: Article = {
 </div>
 
 <h2>Qual comprar</h2>
-<p>Escolha o <strong>Avant Hummer</strong> se o objetivo é destacar uma árvore, uma palmeira ou um canteiro com foco direcionado, gastando pouco. Para a maioria dos quintais com gramado, é a escolha mais equilibrada, e a nota editorial dele neste comparativo é 8,1.</p>
+<p>Escolha o <strong>Avant Hummer</strong> se o objetivo é destacar uma árvore, uma palmeira ou um canteiro com foco direcionado, gastando pouco. O kit já dá dois pontos de luz. Para a maioria dos quintais com gramado, é a escolha mais equilibrada, e a nota editorial dele neste comparativo é 8,1.</p>
 <p>Escolha o <strong>Taschibra Circolare</strong> se a prioridade é marcar caminho e borda com luz difusa, aceitando o preço mais alto e a garantia mais curta. Seja qual for, confirme no anúncio a cor da luz e a voltagem, instale com eletricista e posicione fora do trajeto do cortador. Para o quintal inteiro, o texto de <a href="/artigos/moveis-e-ombrelone-sobre-a-grama-manchas-e-rodizio">móveis e ombrelone sobre a grama</a> mostra como organizar o que fica sobre o gramado.</p>
 <div class="buy-btn">
-  <a href="https://www.amazon.com.br/dp/B079B3H5X6?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Avant Hummer na Amazon agora ↗</a>
+  <a href="https://www.amazon.com.br/dp/B0FV52J1RC?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Kit 2 Avant Hummer na Amazon agora ↗</a>
 </div>
 
 <div class="buy-btn">
@@ -151,6 +153,6 @@ export const article: Article = {
     { question: "Espeto de jardim pode ficar na chuva?", answer: "Os dois modelos têm proteção IP65 segundo as fichas oficiais, indicada para áreas externas com chuva. Isso não vale para a fiação e as emendas: elas precisam de proteção própria, caixa para uso externo e instalação por eletricista." },
     { question: "A luz de jardim a fio estraga a grama?", answer: "A luz em si não estraga. O que machuca a grama é a base cravada onde o cortador bate e o cabo esticado sobre o gramado. Recue o ponto de luz para canteiro ou brita e passe o cabo por eletroduto, fora do trajeto de corte." },
     { question: "O Taschibra Circolare serve como poste ou como espeto?", answer: "As lojas descrevem o Circolare 15100115 como instalável em pé ou preso a um espeto, e a imagem oficial mostra a haste. Confira no anúncio o que vem na caixa antes de comprar, porque o conteúdo pode variar por vendedor." },
-    { question: "Qual dos dois sai mais em conta?", answer: "Na faixa de mercado consultada, o Avant Hummer costuma sair bem mais em conta que o Taschibra Circolare. O preço muda por cor da luz, vendedor e promoção, e o valor do dia aparece ao clicar no botão de compra." },
+    { question: "Qual dos dois sai mais em conta?", answer: "Na faixa de mercado consultada, o kit com 2 espetos Avant Hummer costuma sair mais em conta que um Taschibra Circolare. O preço muda por cor da luz, vendedor e promoção, e o valor do dia aparece ao clicar no botão de compra." },
   ],
 };

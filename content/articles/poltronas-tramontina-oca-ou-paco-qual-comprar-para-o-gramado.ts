@@ -114,7 +114,7 @@ export const article: Article = {
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B07CSH4SDW?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Paco na Amazon agora ↗</a>
 </div>
-<p>O preço sobe com cor menos comum, frete rápido e estoque curto, e cai em promoção de loja. Se a ideia é montar um par ou um conjunto, some o frete de cada peça, porque são objetos grandes. Veja também a <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação das cadeiras Tramontina Iguape, Guarapari e Atalaia</a>, bem mais em conta, caso o orçamento seja apertado.</p>
+<p>O preço sobe com cor menos comum, frete rápido e estoque curto, e cai em promoção de loja. Se a ideia é montar um par ou um conjunto, some o frete de cada peça, porque são objetos grandes. Veja também a <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">comparação das cadeiras Tramontina Iguape, Diana e Atalaia</a>, bem mais em conta, caso o orçamento seja apertado.</p>
 <p>Observação: esta faixa de preço foi consultada em lojas e sites da internet, não só na Amazon, e muda por vendedor, região e promoção. O preço do dia aparece ao clicar no botão de compra.</p>
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B076JYQ8XL?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Poltrona Oca na Amazon agora ↗</a>

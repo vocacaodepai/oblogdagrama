@@ -46,7 +46,7 @@ export const article: Article = {
 <h2>O que muda entre a Tambaú, a Noronha e a Cassino?</h2>
 <p>Pelas fichas, as três são de polipropileno injetado e têm abertura de 33 mm de diâmetro para guarda-sol. A Tambaú mede 72 cm de altura por 70 x 70 cm de tampo e pesa 3,8 kg. A Noronha mede 71 cm de altura por 68 x 68 cm e pesa 3,15 kg. A Cassino é redonda e desmontável, com 72 cm de altura, 89 x 89 cm e 4,78 kg.</p>
 <p>As duas quadradas empilham, e a Cassino se separa em partes para guardar. A ficha da Tambaú diz até 24 peças empilhadas. A da Noronha traz números ligeiramente diferentes entre a ficha (até 32) e a descrição (até 30), então confira no anúncio.</p>
-<p>A ficha não informa limite de peso para nenhuma das três, por isso este texto não afirma carga máxima. Num jardim, o conjunto pede também a cadeira certa: veja o comparativo das <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">cadeiras Tramontina Iguape, Guarapari e Atalaia</a>, que combinam em material e cor.</p>
+<p>A ficha não informa limite de peso para nenhuma das três, por isso este texto não afirma carga máxima. Num jardim, o conjunto pede também a cadeira certa: veja o comparativo das <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">cadeiras Tramontina Iguape, Diana e Atalaia</a>, que combinam em material e cor.</p>
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B0C5YM4TGH?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Mesa Noronha na Amazon agora ↗</a>
 </div>

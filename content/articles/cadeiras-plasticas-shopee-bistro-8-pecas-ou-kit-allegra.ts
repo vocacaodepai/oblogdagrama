@@ -51,7 +51,7 @@ export const article: Article = {
   ],
   content: `
 <p>Para cadeiras plásticas no gramado do quintal, o melhor entre os dois anúncios que olhamos na Shopee é o <strong>kit bistrô com 8 cadeiras</strong> da loja Gomes Home, com 1.643 vendas e nota 4,9. O desenho clássico de encosto vazado é leve, empilha e custa pouco por cadeira. O <strong>kit Allegra</strong> da Glamour Decora, com 2.857 vendas e nota 4,7, traz 4 cadeiras de visual moderno e serve melhor para quem quer decoração do que volume.</p>
-<p>A comparação parte do que cada anúncio informa e das avaliações de compradores, sem teste físico nosso. Se você prefere ver modelos de fabricante, leia também o comparativo das <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">cadeiras Tramontina Iguape, Guarapari e Atalaia</a>.</p>
+<p>A comparação parte do que cada anúncio informa e das avaliações de compradores, sem teste físico nosso. Se você prefere ver modelos de fabricante, leia também o comparativo das <a href="/artigos/cadeiras-tramontina-iguape-guarapari-ou-atalaia-qual-escolher">cadeiras Tramontina Iguape, Diana e Atalaia</a>.</p>
 
 <div class="callout-box"><span class="callout-label">Transparência Shopee</span><p>O Blog da Grama é afiliado da Shopee e pode ganhar uma comissão se você comprar pelos botões desta página, sem custo extra para você. O preço e o vendedor do dia aparecem ao clicar no botão de compra. A análise parte do anúncio e das avaliações de compradores, sem teste físico nosso.</p></div>
 <div class="buy-btn">
