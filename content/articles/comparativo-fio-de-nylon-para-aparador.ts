@@ -3,7 +3,7 @@ import type { Article } from "@/lib/types";
 export const article: Article = {
   slug: "comparativo-fio-de-nylon-para-aparador",
   title: "Fio de nylon para aparador: qual espessura e embalagem",
-  seoTitle: "Fio de nylon para aparador: qual comprar em 2026",
+  seoTitle: "Fio de nylon para aparador: qual comprar em 2027",
   excerpt:
     "Fio de nylon para aparador e roçadeira: compare o carretel de 1,8 mm, o rolo de 1,8 mm com 20 m e o fio de 2,4 mm da Tramontina e escolha pela ficha técnica.",
   metaDescription:
@@ -13,6 +13,7 @@ export const article: Article = {
   productSubcategory: "aparador-rocadeira",
   productScore: 8.0,
   date: "2026-10-12",
+  updated: "2027-01-01",
   readTime: 8,
   imageQuery: "grass trimmer nylon line",
   seed: 1202,
@@ -121,7 +122,7 @@ export const article: Article = {
 <p>Depois do corte, recolha os restos com um <a href="/artigos/review-rastelo-para-gramado">rastelo para gramado</a> ou um <a href="/artigos/review-soprador-de-folhas-eletrico">soprador de folhas elétrico</a>. Para acabamento de canto sem máquina, uma <a href="/artigos/review-tesoura-de-grama-para-bordas">tesoura de grama para bordas</a> ou um <a href="/artigos/review-corta-bordas-manual-para-gramado">corta-bordas manual</a> podem bastar.</p>
 
 <h2>Variação de preço</h2>
-<p>Pela pesquisa em lojas e comparadores, a faixa de mercado do carretel de 1,8 mm com 8 m costuma variar de R$ 20 a R$ 40. O rolo de 1,8 mm com 20 m costuma variar de R$ 15 a R$ 30, e o fio de 2,4 mm com 12 m costuma variar de R$ 25 a R$ 35.</p>
+<p>Pela pesquisa em lojas e comparadores, a faixa de mercado do carretel de 1,8 mm com 8 m costuma variar de R$ 20 a R$ 40. O rolo de 1,8 mm com 20 m costuma variar de R$ 15 a R$ 30, e o fio de 2,4 mm com 12 m costuma variar de R$ 20 a R$ 35.</p>
 <p>O rolo de 20 m costuma sair mais em conta, e também tem o melhor custo por metro, mesmo com o trabalho de enrolar. O carretel cobra pela praticidade. O fio de 2,4 mm só entra na conta se você tem uma das roçadeiras compatíveis.</p>
 <p>Os valores variam com vendedor, frete e oferta do dia, então use a faixa só como régua. Se o rolo custa quase o mesmo que o carretel, compare os metros, porque o preço por metro mostra qual compensa. O preço do dia aparece ao clicar no botão de compra.</p>
 <div class="buy-btn">
