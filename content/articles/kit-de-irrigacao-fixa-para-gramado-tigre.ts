@@ -2,8 +2,8 @@ import type { Article } from "@/lib/types";
 
 export const article: Article = {
   slug: "kit-de-irrigacao-fixa-para-gramado-tigre",
-  title: "Os 2 melhores aspersores fixos Tigre para gramado em 2026",
-  seoTitle: "Melhores aspersores fixos Tigre para gramado em 2026",
+  title: "Os 2 melhores aspersores fixos Tigre para gramado em 2027",
+  seoTitle: "Melhores aspersores fixos Tigre para gramado em 2027",
   excerpt:
     "Kit de irrigação fixa para gramado: compare o aspersor Tigre Sempre Verde 180° e 360° por alcance, vazão e pressão, e veja o que falta para montar o sistema.",
   metaDescription:
@@ -13,7 +13,7 @@ export const article: Article = {
   productSubcategory: "kit-irrigacao",
   productScore: 7.8,
   date: "2026-10-11",
-  updated: "2026-10-11",
+  updated: "2027-01-01",
   readTime: 9,
   imageQuery: "lawn sprinkler head watering",
   seed: 1003,
