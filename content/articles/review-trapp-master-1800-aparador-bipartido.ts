@@ -150,7 +150,7 @@ export const article: Article = {
 
 <h2>Variação de preço</h2>
 <p>O Trapp Master 1800 costuma variar de R$ 270 a R$ 370, conforme a tensão, o vendedor e a promoção. A versão de 220 V pode sair por valor diferente da de 127 V. Na conta final, some a extensão elétrica e o fio de reposição. O preço do dia aparece ao clicar no botão de compra.</p>
-<p>Observação: esta faixa de preço foi consultada em lojas e sites da internet, não só na Amazon, e muda por vendedor, região e promoção.</p>
+<p>Observação: esta faixa é uma estimativa feita a partir do anúncio da versão de 127 V na Amazon, porque não conseguimos preço atual em outras lojas. Ela muda por vendedor, região e promoção.</p>
 
 <div class="buy-btn">
   <a href="https://www.amazon.com.br/dp/B0GZPFBMB3?tag=oblogdagrama-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Trapp Master 1800 na Amazon agora ↗</a>
